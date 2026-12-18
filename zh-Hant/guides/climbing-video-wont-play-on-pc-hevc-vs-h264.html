@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>攀岩影片在別的手機或電腦上播不出來？檢查 HEVC 與 H.264 · CruxCut</title>
+<meta name="description" content="攀岩影片在自己的 iPhone 上能播，在朋友的電腦或舊裝置上卻打不開，可能是存成了 HEVC 格式。看看 Apple、Microsoft 和 YouTube 怎麼說，以及如何製作相容的副本。">
+<link rel="canonical" href="https://www.cruxcut.com/zh-Hant/guides/climbing-video-wont-play-on-pc-hevc-vs-h264"><link rel="alternate" hreflang="en" href="https://www.cruxcut.com/guides/climbing-video-wont-play-on-pc-hevc-vs-h264"><link rel="alternate" hreflang="ko" href="https://www.cruxcut.com/ko/guides/climbing-video-wont-play-on-pc-hevc-vs-h264"><link rel="alternate" hreflang="ja" href="https://www.cruxcut.com/ja/guides/climbing-video-wont-play-on-pc-hevc-vs-h264"><link rel="alternate" hreflang="es" href="https://www.cruxcut.com/es/guides/climbing-video-wont-play-on-pc-hevc-vs-h264"><link rel="alternate" hreflang="zh-Hans" href="https://www.cruxcut.com/zh-Hans/guides/climbing-video-wont-play-on-pc-hevc-vs-h264"><link rel="alternate" hreflang="fr" href="https://www.cruxcut.com/fr/guides/climbing-video-wont-play-on-pc-hevc-vs-h264"><link rel="alternate" hreflang="de" href="https://www.cruxcut.com/de/guides/climbing-video-wont-play-on-pc-hevc-vs-h264"><link rel="alternate" hreflang="it" href="https://www.cruxcut.com/it/guides/climbing-video-wont-play-on-pc-hevc-vs-h264"><link rel="alternate" hreflang="pt" href="https://www.cruxcut.com/pt/guides/climbing-video-wont-play-on-pc-hevc-vs-h264"><link rel="alternate" hreflang="ru" href="https://www.cruxcut.com/ru/guides/climbing-video-wont-play-on-pc-hevc-vs-h264"><link rel="alternate" hreflang="uk" href="https://www.cruxcut.com/uk/guides/climbing-video-wont-play-on-pc-hevc-vs-h264"><link rel="alternate" hreflang="pl" href="https://www.cruxcut.com/pl/guides/climbing-video-wont-play-on-pc-hevc-vs-h264"><link rel="alternate" hreflang="cs" href="https://www.cruxcut.com/cs/guides/climbing-video-wont-play-on-pc-hevc-vs-h264"><link rel="alternate" hreflang="sk" href="https://www.cruxcut.com/sk/guides/climbing-video-wont-play-on-pc-hevc-vs-h264"><link rel="alternate" hreflang="hu" href="https://www.cruxcut.com/hu/guides/climbing-video-wont-play-on-pc-hevc-vs-h264"><link rel="alternate" hreflang="nl" href="https://www.cruxcut.com/nl/guides/climbing-video-wont-play-on-pc-hevc-vs-h264"><link rel="alternate" hreflang="tr" href="https://www.cruxcut.com/tr/guides/climbing-video-wont-play-on-pc-hevc-vs-h264"><link rel="alternate" hreflang="he" href="https://www.cruxcut.com/he/guides/climbing-video-wont-play-on-pc-hevc-vs-h264"><link rel="alternate" hreflang="th" href="https://www.cruxcut.com/th/guides/climbing-video-wont-play-on-pc-hevc-vs-h264"><link rel="alternate" hreflang="id" href="https://www.cruxcut.com/id/guides/climbing-video-wont-play-on-pc-hevc-vs-h264"><link rel="alternate" hreflang="zh-Hant" href="https://www.cruxcut.com/zh-Hant/guides/climbing-video-wont-play-on-pc-hevc-vs-h264"><link rel="alternate" hreflang="zh-HK" href="https://www.cruxcut.com/zh-HK/guides/climbing-video-wont-play-on-pc-hevc-vs-h264"><link rel="alternate" hreflang="x-default" href="https://www.cruxcut.com/guides/climbing-video-wont-play-on-pc-hevc-vs-h264">
+<meta property="og:title" content="攀岩影片在別的手機或電腦上播不出來？檢查 HEVC 與 H.264">
+<meta property="og:description" content="攀岩影片在自己的 iPhone 上能播，在朋友的電腦或舊裝置上卻打不開，可能是存成了 HEVC 格式。看看 Apple、Microsoft 和 YouTube 怎麼說，以及如何製作相容的副本。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.cruxcut.com/zh-Hant/guides/climbing-video-wont-play-on-pc-hevc-vs-h264"><meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="攀岩影片在別的手機或電腦上播不出來？檢查 HEVC 與 H.264">
+<meta name="twitter:description" content="攀岩影片在自己的 iPhone 上能播，在朋友的電腦或舊裝置上卻打不開，可能是存成了 HEVC 格式。看看 Apple、Microsoft 和 YouTube 怎麼說，以及如何製作相容的副本。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.cruxcut.com/zh-Hant/guides/climbing-video-wont-play-on-pc-hevc-vs-h264#article",
+      "headline": "攀岩影片在別的手機或電腦上播不出來？檢查 HEVC 與 H.264",
+      "description": "攀岩影片在自己的 iPhone 上能播，在朋友的電腦或舊裝置上卻打不開，可能是存成了 HEVC 格式。看看 Apple、Microsoft 和 YouTube 怎麼說，以及如何製作相容的副本。",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "author": {
+        "@id": "https://www.cruxcut.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.cruxcut.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.cruxcut.com/#app"
+      },
+      "inLanguage":"zh-Hant",
+      "mainEntityOfPage": "https://www.cruxcut.com/zh-Hant/guides/climbing-video-wont-play-on-pc-hevc-vs-h264"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首頁",
+          "item": "https://www.cruxcut.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "指南",
+          "item": "https://www.cruxcut.com/guides"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "影片在其他裝置上播不出來（HEVC 與 H.264）",
+          "item": "https://www.cruxcut.com/zh-Hant/guides/climbing-video-wont-play-on-pc-hevc-vs-h264"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "為什麼我的攀岩影片在 iPhone 上能播，在朋友的電腦上卻不行？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Apple 的支援頁面說，相機格式設為 High Efficiency（高效率）時，iPhone 和 iPad 會以 HEIF 和 HEVC 錄製照片與影片，而較舊的 JPEG 和 H.264 格式與其他裝置和作業系統的相容性更廣。Microsoft 的 OneDrive 頁面說，在 Android 手機或 PC 等非 Apple 裝置上，沒有額外的 App 可能無法開啟 HEIF 和 HEVC 檔案，而在 Windows 上可能需要安裝轉碼器（codec）。這些頁面是在 2026 年 12 月 18 日閱讀的。我們沒有測試你的具體檔案，所以格式是值得檢查的可能原因，而不是確定的原因。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "怎麼讓 iPhone 改用 H.264 錄影？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Apple 的頁面說，打開 Settings（設定），點 Camera（相機），點 Formats（格式），再點 Most Compatible（最相容）。頁面說之後所有新拍的照片和影片都會使用 JPEG 或 H.264，想改回節省空間的格式時選 High Efficiency 即可。頁面也說，這個設定只出現在能以 HEIF 或 HEVC 拍攝的 iPhone 和 iPad 上；Microsoft 的頁面則提到，有些 iOS 裝置已經沒有 Most Compatible 選項。頁面沒有提到已經錄好的影片會跟著改變，所以這些影片需要另外轉檔出一份副本。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "已經錄好的 HEVC 影片要怎麼轉檔？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Apple 的頁面介紹了在 Mac 上的兩種方法。在 QuickTime Player 中開啟影片，選擇「檔案」，再選 Export As，存檔前把彈出式選單從 Smaller File Size (HEVC) 改成 Greater Compatibility (H.264)。或者在 Finder 中按住 Control 點按影片，選擇 Services，再選 Encode Selected Video Files，然後從 Settings 選單中選一個 H.264 選項。Apple 的頁面說，如果你看到的是 HEVC 勾選框而不是彈出式選單，存檔前要取消勾選。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "用 AirDrop、Messages 或電子郵件傳送影片就能解決嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Apple 的頁面說，用 AirDrop、Messages 或電子郵件分享時，如果接收的裝置不支援較新的格式，媒體可能會自動以 JPEG 或 H.264 等相容性較高的格式分享。原文用的是「可能」，所以請檢查對方收到的那份副本。頁面也說，透過 iCloud Photos 分享會保留原始的格式、解析度和影格速率。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "CruxCut 會改變影片格式嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "我們在 2026 年 12 月 18 日閱讀的 CruxCut App Store 頁面說，可以用 9:16、3:4 或 1:1 匯出，並說明免費匯出最高可達 FHD。頁面沒有說 CruxCut 匯出時使用哪一種影片轉碼器，我們也沒有測試過，所以本指南不對 CruxCut 匯出檔的格式做任何主張。如果完成的檔案在某處打不開，請用本指南的檢查方法，檢查你實際匯出的那個檔案。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+        :root{--bg:#0d0f12;--surface:#161a1f;--surface2:#1d2229;--line:#2a3038;--text:#f5f0e8;--muted:#b9b9b9;--brand:#e74408;--brand2:#ff8a3d;--yellow:#ffd400}
+        *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.68}
+        header{position:sticky;top:0;z-index:10;background:rgba(13,15,18,.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+        .nav{max-width:920px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}.wordmark{font-size:23px;font-weight:850;color:var(--text);text-decoration:none}.wordmark span{color:var(--brand)}
+        .navlinks{display:flex;align-items:center;gap:14px}.navlinks>a{color:var(--muted);text-decoration:none;font-size:14px}.navlinks .cta{background:var(--brand);color:#fff;padding:9px 13px;border-radius:9px;font-weight:750}
+        main{max-width:920px;margin:auto;padding:62px 22px 96px}.eyebrow{color:var(--brand);font-size:12px;font-weight:850;letter-spacing:.1em;text-transform:uppercase}.hero h1{font-size:clamp(40px,8vw,72px);line-height:1.02;letter-spacing:-.045em;margin:12px 0 20px;max-width:820px}
+        .dek{font-size:20px;color:var(--muted);max-width:720px}.meta{font-size:13px;color:var(--muted);margin-top:22px}.article{max-width:760px;margin-top:62px}.article h2{font-size:28px;line-height:1.2;margin:52px 0 16px;padding-left:14px;border-left:4px solid var(--brand)}.article h3{font-size:20px;margin:28px 0 8px}
+        .article p,.article li{font-size:17px}.article li{margin:8px 0}.article strong{color:#fff}.article a{color:var(--brand2)}blockquote{margin:24px 0;padding:18px 20px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:0 14px 14px 0;color:var(--muted)}
+        .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;margin:22px 0}table{width:100%;border-collapse:collapse;font-size:15px}th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}th{background:var(--surface2)}tr:last-child td{border-bottom:0}
+        .checklist{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 22px}.product{margin:54px 0;padding:28px;background:linear-gradient(135deg,var(--brand),var(--brand2));border-radius:20px;color:#fff}.product h2{border:0;padding:0;margin:0 0 10px}.product p{margin:0 0 20px}.product a{display:inline-block;background:#fff;color:#1c1a14;text-decoration:none;padding:11px 16px;border-radius:10px;font-weight:800}
+        footer{max-width:920px;margin:auto;padding:26px 22px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}@media(max-width:620px){.navlinks>a:first-child{display:none}.article p,.article li{font-size:16px}}
+
+.breadcrumb{font-size:14px;margin-bottom:24px;color:var(--muted)}.breadcrumb a{color:var(--muted)}.article{margin-top:32px}.faq-item{padding:16px 0;border-bottom:1px solid var(--line)}.faq-item summary{font-size:18px;font-weight:700;cursor:pointer}.faq-item p{color:var(--muted)}
+</style>
+<script src="/assets/home/attribution.js" defer></script>
+</head>
+<body>
+<header><nav class="nav"><a class="wordmark" href="/">cruxcut<span>.</span></a><div class="navlinks"><a href="/zh-Hant/guides/">指南</a><a class="cta" href="https://apps.apple.com/app/apple-store/id6771268613?pt=127608181&amp;ct=hevc_format_guide&amp;mt=8">App Store</a><a class="cta" href="https://play.google.com/store/apps/details?id=com.threepointlab.cruxcut">Google Play</a></div></nav></header>
+<main>
+<nav class="breadcrumb" aria-label="導覽路徑"><a href="/">首頁</a> / <a href="/zh-Hant/guides/">指南</a> / 影片在其他裝置上播不出來（HEVC 與 H.264）</nav>
+<section class="hero"><div class="eyebrow">影片格式</div><h1>攀岩影片在別的手機或電腦上播不出來？檢查 HEVC 與 H.264</h1><p class="dek">在自己的 iPhone 上能播，在電腦或舊裝置上卻打不開的影片，可能是存成了 HEVC。以下整理 Apple、Microsoft 和 YouTube 的說法，以及如何製作相容的副本。</p><p class="meta">發布日期：2026 年 12 月 18 日 · CruxCut 團隊</p></section>
+<article class="article">
+<h2>重點整理</h2>
+<p>如果攀岩影片在你的 iPhone 上播得好好的，到了朋友的電腦、舊裝置或其他 App 上卻打不開、無法預覽或畫面不對，值得檢查的一件事就是影片格式。Apple 的支援頁面說，iPhone 可以用 HEVC（也稱為 H.265）或較舊的 H.264 錄影。HEVC 比較省空間，但 Apple 的頁面和 Microsoft 的 OneDrive 頁面都說，其他裝置在沒有額外支援的情況下可能無法開啟它。下面說明如何確認你的檔案格式、如何製作相容性更高的副本，以及想讓新影片改用 H.264 錄製時要改哪個設定。我們沒有測試你的檔案，所以請把格式當作一個需要確認或排除的可能原因。</p>
+<h2>步驟 1：了解這兩種格式</h2>
+<p>我們在 2026 年 12 月 18 日閱讀的 Apple 頁面（關於在 Apple 裝置上使用 HEIF 或 HEVC 媒體）說，HEVC（High Efficiency Video Coding，高效率視訊編碼），也稱為 H.265，用於影片；HEIF 和 HEVC 的壓縮效果比 JPEG 和 H.264 更好，因此在保持相同視覺品質的同時，在你的裝置和 iCloud Photos 上佔用的儲存空間更少。同一頁面說，建議以 HEIF 和 HEVC 拍攝，而 iPhone 7 或 iPhone 7 Plus 及更新機型可以用這些格式拍攝。</p>
+<p>Apple 的頁面也說，較舊的格式與其他裝置和作業系統的相容性更廣。所以這是一種取捨：較新的格式是省空間的選擇，較舊的格式則是支援範圍更廣的選擇。我們沒有測量攀岩影片的檔案大小。</p>
+<h2>步驟 2：確認格式是否可能是問題所在</h2>
+<p>以下是我們的建議，不是經過測試的規則。</p>
+<ol>
+<li><strong>記下是在哪裡出問題。</strong>如果影片在你自己的 iPhone 和 Photos App 上能播，只在另一台電腦、手機或剪輯軟體上不行，那麼比起檔案損壞，更可能是格式或轉碼器的問題。</li>
+<li><strong>看看是哪台裝置打不開。</strong>Microsoft 的 OneDrive 頁面說，在 Android 手機和 PC 等非 Apple 裝置上，你可以在 OneDrive 中預覽 HEIF 和 HEVC 檔案並將其儲存到裝置上，但沒有額外的 App 可能無法開啟。頁面也說，你可以在任何瀏覽器中透過 OneDrive 網站檢視這些檔案，而在 Windows 電腦上可能需要安裝轉碼器，Microsoft 和其他 App 開發者都有提供。</li>
+<li><strong>在舊裝置上檢查解析度和影格速率。</strong>Apple 的頁面說，在部分舊裝置上，HEVC 的支援程度會受影片的解析度和影格速率影響，而 1080p 以下的解析度和 60 fps 以下的影格速率與舊裝置的相容性更廣。因此，較長的慢動作或高影格速率攀岩片段值得另外測試。</li>
+</ol>
+<h2>步驟 3：為已經錄好的影片製作相容的副本</h2>
+<p>Apple 的頁面說，可以用 Apple 或第三方 App 把 HEVC 媒體匯出成其他格式，手動轉檔。頁面舉了以下 Mac 上的例子：</p>
+<ul>
+<li><strong>QuickTime Player：</strong>開啟 HEVC 影片，選擇「檔案」，再選 Export As，在對話框中用彈出式選單把 Smaller File Size (HEVC) 改成 Greater Compatibility (H.264)，然後再按「儲存」。如果看到的是 HEVC 勾選框而不是彈出式選單，存檔前先取消勾選。</li>
+<li><strong>Finder：</strong>按住 Control 點按影片，選擇 Services，再選 Encode Selected Video Files，然後在 Encode Media 視窗中，從 Settings 選單選一個 H.264 選項。</li>
+</ul>
+<p>以下是我們的建議，不是經過測試的規則。保留原始檔，把相容的檔案另存成副本，讓原始檔維持錄製時的格式。然後先在原本出問題的裝置上試播這份副本，再傳給更多人。</p>
+<h2>步驟 4：了解分享時會發生什麼事</h2>
+<p>Apple 的頁面說，如果透過 iCloud Photos 分享，媒體會保留原始的格式、解析度和影格速率。如果用 AirDrop、Messages 或電子郵件分享，而接收的裝置不支援較新的格式，媒體可能會自動以 JPEG 或 H.264 等相容性較高的格式分享。因為這被描述為「可能」發生的事，請在接收端確認影片，不要直接假設它已經被轉檔。</p>
+<p>Apple 的頁面也說，透過 USB 從連接的 iPhone 或 iPad 把 HEIF 或 HEVC 媒體匯入 Photos、Image Capture 或 PC 時，媒體可能會被轉成 JPEG 或 H.264。頁面說，如果不想被轉檔，就打開 Settings，點 Apps，點 Photos，往下捲動，再點 Keep Originals（保留原始檔）。</p>
+<h2>步驟 5：決定之後是否改用 H.264 錄影</h2>
+<p>Apple 的頁面說，要用較舊的格式拍攝，就打開 Settings，點 Camera，點 Formats，再點 Most Compatible。頁面說之後所有新拍的照片和影片都會使用 JPEG 或 H.264，想改回節省空間的格式時選 High Efficiency。頁面補充說，這個設定只出現在能以 HEIF 或 HEVC 拍攝的 iPhone 和 iPad 上；Microsoft 的頁面則提到，有些 iOS 裝置已經沒有 Most Compatible 選項。</p>
+<p>以下是我們的建議，不是經過測試的規則。如果你的攀岩影片大多是傳給無法開啟 HEVC 的人或軟體，改用 Most Compatible 錄影也許能省下反覆轉檔的麻煩。如果你大多在自己的 iPhone 上觀看和剪輯，預設格式可能就夠用了，只在需要時轉一份副本，就不必讓每個片段都佔用更多儲存空間。如果儲存空間已經很吃緊，請參考<a href="/zh-Hant/guides/free-up-phone-space-climbing-videos">清出儲存空間又不弄丟完攀片段</a>。</p>
+<h2>上傳到 YouTube：上傳頁面的建議</h2>
+<p>我們在 2026 年 12 月 18 日閱讀的 YouTube Help 建議上傳編碼設定頁面，列出的容器格式是 MP4，影片轉碼器是 H.264，音訊為 AAC-LC 或 Opus。頁面也說，內容應以錄製時的影格速率上傳。那個頁面列的是建議設定，我們沒有測試其他格式會怎樣，所以並不是說其他檔案就會上傳失敗。如果上傳出了狀況，可以試試相容的 H.264 副本。</p>
+<h2>CruxCut 能幫上什麼</h2>
+<p>我們在 2026 年 12 月 18 日閱讀的 CruxCut App Store 頁面說，它能在腳架或手持拍攝的影片中找到攀岩者，並用流暢的縮放和平移跟著每個動作；你的影片在 iPhone 上分析，絕不上傳到伺服器；可以用 9:16、3:4 或 1:1 匯出，免費最高可達 FHD。頁面沒有說 CruxCut 匯出時使用哪一種影片轉碼器，所以本指南對此不做任何主張。關於分享後影片看起來比原始檔差的其他原因，請參考<a href="/zh-Hant/guides/blurry-climbing-video-after-sharing">攀岩影片分享後變模糊的原因</a>。</p>
+<h2>攀岩影片在某處打不開時的檢查清單</h2>
+<div class="checklist"><ul>
+<li>影片在你自己的 iPhone 上能播，只在某一台裝置或某個 App 上不行嗎？</li>
+<li>出問題的是 PC、舊裝置，或是可能需要轉碼器的軟體嗎？</li>
+<li>你試過相容的 H.264 副本，並在那台裝置上測試了嗎？</li>
+<li>原始檔有完整保留、沒有動過嗎？</li>
+<li>你是否想讓新影片改用 Most Compatible 錄製，並了解這是一種取捨？</li>
+</ul></div>
+<p>關於 HEIF、HEVC、H.264、相機格式、分享和轉檔的細節，來自 Apple Support 關於在 Apple 裝置上使用 HEIF 或 HEVC 媒體的頁面。關於在非 Apple 裝置和 Windows 上開啟這些檔案的細節，來自 Microsoft Support 關於 OneDrive 上傳 HEIF 和 HEVC 的頁面。關於 YouTube 的細節來自 YouTube Help 的建議上傳編碼設定。關於 CruxCut 的細節來自它的 App Store 頁面。以上皆於 2026 年 12 月 18 日閱讀。選單、App 和政策都會變動。本指南描述的是這些公開頁面的說法，不是實測結果，我們也沒有測試每一款手機、電腦或 App。</p>
+<h2>常見問題</h2>
+<details class="faq-item" data-faq-question="為什麼我的攀岩影片在 iPhone 上能播，在朋友的電腦上卻不行？"><summary>為什麼我的攀岩影片在 iPhone 上能播，在朋友的電腦上卻不行？</summary><p>Apple 的支援頁面說，相機格式設為 High Efficiency（高效率）時，iPhone 和 iPad 會以 HEIF 和 HEVC 錄製照片與影片，而較舊的 JPEG 和 H.264 格式與其他裝置和作業系統的相容性更廣。Microsoft 的 OneDrive 頁面說，在 Android 手機或 PC 等非 Apple 裝置上，沒有額外的 App 可能無法開啟 HEIF 和 HEVC 檔案，而在 Windows 上可能需要安裝轉碼器（codec）。這些頁面是在 2026 年 12 月 18 日閱讀的。我們沒有測試你的具體檔案，所以格式是值得檢查的可能原因，而不是確定的原因。</p></details>
+<details class="faq-item" data-faq-question="怎麼讓 iPhone 改用 H.264 錄影？"><summary>怎麼讓 iPhone 改用 H.264 錄影？</summary><p>Apple 的頁面說，打開 Settings（設定），點 Camera（相機），點 Formats（格式），再點 Most Compatible（最相容）。頁面說之後所有新拍的照片和影片都會使用 JPEG 或 H.264，想改回節省空間的格式時選 High Efficiency 即可。頁面也說，這個設定只出現在能以 HEIF 或 HEVC 拍攝的 iPhone 和 iPad 上；Microsoft 的頁面則提到，有些 iOS 裝置已經沒有 Most Compatible 選項。頁面沒有提到已經錄好的影片會跟著改變，所以這些影片需要另外轉檔出一份副本。</p></details>
+<details class="faq-item" data-faq-question="已經錄好的 HEVC 影片要怎麼轉檔？"><summary>已經錄好的 HEVC 影片要怎麼轉檔？</summary><p>Apple 的頁面介紹了在 Mac 上的兩種方法。在 QuickTime Player 中開啟影片，選擇「檔案」，再選 Export As，存檔前把彈出式選單從 Smaller File Size (HEVC) 改成 Greater Compatibility (H.264)。或者在 Finder 中按住 Control 點按影片，選擇 Services，再選 Encode Selected Video Files，然後從 Settings 選單中選一個 H.264 選項。Apple 的頁面說，如果你看到的是 HEVC 勾選框而不是彈出式選單，存檔前要取消勾選。</p></details>
+<details class="faq-item" data-faq-question="用 AirDrop、Messages 或電子郵件傳送影片就能解決嗎？"><summary>用 AirDrop、Messages 或電子郵件傳送影片就能解決嗎？</summary><p>Apple 的頁面說，用 AirDrop、Messages 或電子郵件分享時，如果接收的裝置不支援較新的格式，媒體可能會自動以 JPEG 或 H.264 等相容性較高的格式分享。原文用的是「可能」，所以請檢查對方收到的那份副本。頁面也說，透過 iCloud Photos 分享會保留原始的格式、解析度和影格速率。</p></details>
+<details class="faq-item" data-faq-question="CruxCut 會改變影片格式嗎？"><summary>CruxCut 會改變影片格式嗎？</summary><p>我們在 2026 年 12 月 18 日閱讀的 CruxCut App Store 頁面說，可以用 9:16、3:4 或 1:1 匯出，並說明免費匯出最高可達 FHD。頁面沒有說 CruxCut 匯出時使用哪一種影片轉碼器，我們也沒有測試過，所以本指南不對 CruxCut 匯出檔的格式做任何主張。如果完成的檔案在某處打不開，請用本指南的檢查方法，檢查你實際匯出的那個檔案。</p></details>
+<h2>相關指南與產品參考</h2>
+<ul><li><a href="/zh-Hant/guides/phone-camera-settings-for-filming-climbing">拍攀岩影片的最佳手機相機設定</a></li><li><a href="/zh-Hant/guides/climbing-video-file-too-large-to-share">攀岩影片檔案太大傳不出去？另存一份較小的副本</a></li><li><a href="/zh-Hant/guides/icloud-climbing-video-wont-download-before-editing">攀岩影片卡在 iCloud？剪輯前先下載原始檔</a></li><li><a href="/zh-Hant/guides/free-up-phone-space-climbing-videos">手機塞滿攀岩影片？清出儲存空間又不弄丟完攀片段</a></li></ul>
+<p>如果剪輯問題還沒解決，請聯絡 <a href="mailto:support@cruxcut.com">support@cruxcut.com</a>。</p>
+</article>
+</main>
+<footer>© 2026 dkdev · CruxCut 由 dkdev 營運 · 代表人：Donggeun Yu · 營業登記號碼 632-01-03887 · 301, 25-13 Ori-ro 34beon-gil, Manan-gu, Anyang-si, Gyeonggi-do, Republic of Korea · <a href="mailto:support@cruxcut.com" style="color:inherit">support@cruxcut.com</a> · <a href="/about" style="color:inherit">關於我們</a> · <a href="/zh-Hant/guides/" style="color:inherit">指南</a> · <a href="/privacy" style="color:inherit">隱私權政策</a> · <a href="/terms" style="color:inherit">服務條款</a><span data-i18n-switcher> · <a href="/guides/climbing-video-wont-play-on-pc-hevc-vs-h264" hreflang="en" lang="en" style="color:inherit">English</a> · <a href="/ko/guides/climbing-video-wont-play-on-pc-hevc-vs-h264" hreflang="ko" lang="ko" style="color:inherit">한국어</a> · <a href="/ja/guides/climbing-video-wont-play-on-pc-hevc-vs-h264" hreflang="ja" lang="ja" style="color:inherit">日本語</a> · <a href="/es/guides/climbing-video-wont-play-on-pc-hevc-vs-h264" hreflang="es" lang="es" style="color:inherit">Español</a> · <a href="/zh-Hans/guides/climbing-video-wont-play-on-pc-hevc-vs-h264" hreflang="zh-Hans" lang="zh-Hans" style="color:inherit">简体中文</a> · <a href="/fr/guides/climbing-video-wont-play-on-pc-hevc-vs-h264" hreflang="fr" lang="fr" style="color:inherit">Français</a> · <a href="/de/guides/climbing-video-wont-play-on-pc-hevc-vs-h264" hreflang="de" lang="de" style="color:inherit">Deutsch</a> · <a href="/it/guides/climbing-video-wont-play-on-pc-hevc-vs-h264" hreflang="it" lang="it" style="color:inherit">Italiano</a> · <a href="/pt/guides/climbing-video-wont-play-on-pc-hevc-vs-h264" hreflang="pt" lang="pt" style="color:inherit">Português (Brasil)</a> · <a href="/ru/guides/climbing-video-wont-play-on-pc-hevc-vs-h264" hreflang="ru" lang="ru" style="color:inherit">Русский</a> · <a href="/uk/guides/climbing-video-wont-play-on-pc-hevc-vs-h264" hreflang="uk" lang="uk" style="color:inherit">Українська</a> · <a href="/pl/guides/climbing-video-wont-play-on-pc-hevc-vs-h264" hreflang="pl" lang="pl" style="color:inherit">Polski</a> · <a href="/cs/guides/climbing-video-wont-play-on-pc-hevc-vs-h264" hreflang="cs" lang="cs" style="color:inherit">Čeština</a> · <a href="/sk/guides/climbing-video-wont-play-on-pc-hevc-vs-h264" hreflang="sk" lang="sk" style="color:inherit">Slovenčina</a> · <a href="/hu/guides/climbing-video-wont-play-on-pc-hevc-vs-h264" hreflang="hu" lang="hu" style="color:inherit">Magyar</a> · <a href="/nl/guides/climbing-video-wont-play-on-pc-hevc-vs-h264" hreflang="nl" lang="nl" style="color:inherit">Nederlands</a> · <a href="/tr/guides/climbing-video-wont-play-on-pc-hevc-vs-h264" hreflang="tr" lang="tr" style="color:inherit">Türkçe</a> · <a href="/he/guides/climbing-video-wont-play-on-pc-hevc-vs-h264" hreflang="he" lang="he" style="color:inherit">עברית</a> · <a href="/th/guides/climbing-video-wont-play-on-pc-hevc-vs-h264" hreflang="th" lang="th" style="color:inherit">ไทย</a> · <a href="/id/guides/climbing-video-wont-play-on-pc-hevc-vs-h264" hreflang="id" lang="id" style="color:inherit">Bahasa Indonesia</a> · <a href="/zh-HK/guides/climbing-video-wont-play-on-pc-hevc-vs-h264" hreflang="zh-HK" lang="zh-HK" style="color:inherit">粵語(香港)</a></span></footer>
+</body>
+</html>

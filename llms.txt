@@ -38,6 +38,7 @@
 - [How to Film and Edit Climbing Videos](https://www.cruxcut.com/guides/how-to-film-and-edit-climbing-videos)
 - [How to Automatically Create Climbing Highlights on iPhone and Android](https://www.cruxcut.com/guides/automatic-climbing-highlights)
 - [Best Apps to Edit Climbing Videos on Android](https://www.cruxcut.com/guides/best-apps-to-edit-climbing-videos-android)
+- [Climbing Video Won't Play on Another Phone or PC? Check HEVC vs H.264](https://www.cruxcut.com/guides/climbing-video-wont-play-on-pc-hevc-vs-h264)
 - [How to Add Text and Captions to a Climbing Video (Grade, Route Name, Beta)](https://www.cruxcut.com/guides/add-text-and-captions-to-climbing-video)
 - [How to Choose a Cover for Your Climbing Reel Before You Post](https://www.cruxcut.com/guides/choose-cover-for-climbing-reel)
 - [Climbing Video Too Bright or Washed Out After Sharing? Check HDR Video](https://www.cruxcut.com/guides/climbing-video-looks-washed-out-hdr-video)
