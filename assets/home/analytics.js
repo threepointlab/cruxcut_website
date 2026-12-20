@@ -3,6 +3,8 @@
    adds heatmaps/session replay. Each stays inert without its id; both are skipped under GPC/DNT. */
 (() => {
   if (navigator.globalPrivacyControl === true || navigator.doNotTrack === "1") return;
+  // Same crawler rule as the first-party counter (src/index.js) so bots, which the homepage forces into arm A, do not dilute A in Amplitude.
+  if (/bot|crawler|spider|headless|slurp|facebookexternalhit|preview|lighthouse/i.test(navigator.userAgent || "")) return;
   const meta = (name) => document.querySelector(`meta[name="${name}"]`)?.content?.trim();
   const root = document.documentElement.dataset || {};
   const clarityId = meta("cruxcut-clarity-id");
