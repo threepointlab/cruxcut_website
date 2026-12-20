@@ -23,17 +23,26 @@ export function classify(href, referrer, previous, now = Date.now()) {
  const source = r && r.origin !== u.origin ? referrerSource(referrer) : 'direct_or_unknown';
  return {source,campaign:'none',method:source === 'direct_or_unknown' ? 'none' : 'referrer',expires:now+TTL};
 }
-export function decorate(href, context, origin) {
- const u = new URL(href,origin);
- if(u.hostname === 'apps.apple.com') u.searchParams.set('ct',`website_${context.source}_${context.campaign}`);
+export const ARMS = ['a','b'];
+// Home A/B install attribution: iOS gets one App Store campaign token per arm (ct=website_home_v2_a|b,
+// kept short so each arm clears App Store Connect's campaign display threshold sooner); Android carries
+// the arm as utm_content in the Play install referrer, which the app stores as install_content.
+const armOf = arm => ARMS.includes(arm) ? arm : null;
+export function decorate(href, context, origin, arm) {
+ const u = new URL(href,origin); const a = armOf(arm);
+ if(u.hostname === 'apps.apple.com') u.searchParams.set('ct',a ? `website_home_v2_${a}` : `website_${context.source}_${context.campaign}`);
  else if(u.origin === origin && u.pathname === '/download/android') {
   u.searchParams.set('source',context.source); u.searchParams.set('campaign',context.campaign); u.searchParams.set('attr_method',context.method);
+  if (a) u.searchParams.set('arm',a); else u.searchParams.delete('arm');
  }
+ else if(u.hostname === 'play.google.com' && u.pathname === '/store/apps/details' && u.searchParams.get('id') === 'com.threepointlab.cruxcut') return playURL(context,a);
  return u.href;
 }
-export function playURL(context) {
+export function playURL(context, arm) {
  const u = new URL('https://play.google.com/store/apps/details?id=com.threepointlab.cruxcut');
- u.searchParams.set('referrer',new URLSearchParams({utm_source:context.source,utm_campaign:context.campaign,utm_medium:'website'}).toString());
+ const r = {utm_source:context.source,utm_campaign:context.campaign,utm_medium:'website'}; const a = armOf(arm);
+ if (a) r.utm_content = `home_v2_${a}`;
+ u.searchParams.set('referrer',new URLSearchParams(r).toString());
  return u.href;
 }
 export function pageBucket(path) { return (path.startsWith('/guides') || /^\/(ko|ja|es|zh-Hans|fr|de|it|pt|ru|uk|pl|cs|sk|hu|nl|tr|he|th|id|zh-Hant|zh-HK)\/guides(\/|$)/.test(path)) ? 'guides' : path.startsWith('/download/android') ? 'android' : path === '/ko/' || path === '/ko' ? 'home_ko' : path === '/' ? 'home_en' : 'other'; }

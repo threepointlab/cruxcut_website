@@ -88,3 +88,22 @@ test('all home and guide landings include attribution script once',async()=>{
   assert.match(scripts[0][0],/\bdefer\b/,file);
  }
 });
+
+test('home_v2 arm is carried to App Store ct and Play install referrer (utm_content) for install attribution',()=>{
+ const c=classify(base+'/?utm_source=instagram&utm_campaign=bio','',null,1);
+ for(const arm of ['a','b']){
+  assert.equal(new URL(decorate('https://apps.apple.com/app/id1?pt=123&mt=8',c,base,arm)).searchParams.get('ct'),`website_home_v2_${arm}`);
+  assert.ok(`website_home_v2_${arm}`.length<=40);
+  const play=new URL(playURL(c,arm)).searchParams.get('referrer');
+  assert.equal(play,`utm_source=instagram&utm_campaign=bio&utm_medium=website&utm_content=home_v2_${arm}`);
+  const dl=new URL(decorate(base+'/download/android?lang=en',c,base,arm));assert.equal(dl.searchParams.get('arm'),arm);
+  assert.equal(attributedPlayURL(dl),playURL(c,arm));
+  assert.equal(decorate('https://play.google.com/store/apps/details?id=com.threepointlab.cruxcut',c,base,arm),playURL(c,arm));
+ }
+ for(const arm of [undefined,'none','c','<x>']){
+  assert.equal(new URL(decorate('https://apps.apple.com/app/id1?pt=123&mt=8',c,base,arm)).searchParams.get('ct'),'website_instagram_bio');
+  assert.equal(new URL(playURL(c,arm)).searchParams.get('referrer'),'utm_source=instagram&utm_campaign=bio&utm_medium=website');
+ }
+ assert.equal(attributedPlayURL(new URL(base+'/download/android?source=instagram&campaign=bio&arm=evil')),playURL(c));
+ assert.equal(decorate('https://play.google.com/store/apps/details?id=other.app',c,base,'a'),'https://play.google.com/store/apps/details?id=other.app');
+});

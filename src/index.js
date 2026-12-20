@@ -11,7 +11,9 @@ export function attributedPlayURL(url) {
     const source = url.searchParams.get('source'); const campaign = url.searchParams.get('campaign');
     if (!ATTR_SOURCES.includes(source) || !ATTR_CAMPAIGNS.includes(campaign)) return PLAY_URL;
     const target = new URL(PLAY_URL);
-    target.searchParams.set('referrer',new URLSearchParams({utm_source:source,utm_campaign:campaign,utm_medium:'website'}).toString());
+    const referrer = {utm_source:source,utm_campaign:campaign,utm_medium:'website'};
+    const arm = url.searchParams.get('arm'); if (arm === 'a' || arm === 'b') referrer.utm_content = `home_v2_${arm}`;
+    target.searchParams.set('referrer',new URLSearchParams(referrer).toString());
     return target.href;
 }
 export async function attributionEvent(request, env) {
@@ -67,7 +69,7 @@ export function inspectPlayListing(html, finalUrl, releaseVerified = false) {
     const canonical = [...html.matchAll(/<link\b[^>]*rel=["']canonical["'][^>]*href=["']([^"']+)["'][^>]*>/gi)].some(([, value]) => {
         try { const u = new URL(value.replace(/&amp;/g, "&")); return u.hostname === "play.google.com" && u.pathname === "/store/apps/details" && u.searchParams.get("id") === PLAY_PACKAGE; } catch { return false; }
     });
-    const identified = apps.some(app => app["@type"] === "SoftwareApplication" && /(?:^|[\s:])CruxCut(?:\s|$)/i.test(app.name || "") && (canonical || (app.url || app["@id"] || "").includes(`/store/apps/details?id=${PLAY_PACKAGE}`)));
+    const identified = apps.some(app => app["@type"] === "SoftwareApplication" && /(?:^|[\s:])CruxCut(?=$|[\s:])/i.test(app.name || "") && (canonical || (app.url || app["@id"] || "").includes(`/store/apps/details?id=${PLAY_PACKAGE}`)));
     if (!identified || /pre[-\s]?register|pre[-\s]?registration|coming soon/i.test(html.replace(/<script\b[\s\S]*?<\/script>/gi, ""))) return false;
     const installButton = [...html.matchAll(/<button\b([^>]*)>([\s\S]*?)<\/button>/gi)].some(([, attrs, text]) => {
         if (/\bdisabled\b|aria-disabled=["']true["']/i.test(attrs)) return false;

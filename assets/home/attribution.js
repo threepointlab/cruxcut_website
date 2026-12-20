@@ -19,9 +19,10 @@
    // Mirror the same bounded event to an optional behaviour-analytics adapter (analytics.js), if loaded.
    try { if (typeof window.dispatchEvent === 'function' && typeof CustomEvent === 'function') window.dispatchEvent(new CustomEvent('cruxcut:track',{detail:JSON.parse(body)})); } catch { /* Optional. */ }
   };
-  window.cruxcutAttribution = {playURL:() => core.playURL(context)};
+  const storeArm = arm === 'none' ? undefined : arm;
+  window.cruxcutAttribution = {playURL:() => core.playURL(context,storeArm)};
   const decorate = () => document.querySelectorAll('a[href]').forEach(a => {
-   try { a.href = core.decorate(a.href,context,location.origin); } catch { /* Ignore non-HTTP links. */ }
+   try { a.href = core.decorate(a.href,context,location.origin,storeArm); } catch { /* Ignore non-HTTP links. */ }
   });
   decorate();
   send('pageview');
@@ -33,7 +34,7 @@
    if (!target) return;
    const explicit = a.closest('[data-cta-placement]')?.dataset?.ctaPlacement;
    const placement = PLACEMENTS.includes(explicit) ? explicit : a.closest('dialog') ? 'dialog' : a.closest('footer') ? 'footer' : a.closest('nav') ? 'nav' : a.closest('.hero') ? 'hero' : a.closest('.final-cta') ? 'final' : 'community';
-   a.href = core.decorate(a.href,context,location.origin);
+   a.href = core.decorate(a.href,context,location.origin,storeArm);
    send('click',target,placement);
   },true);
   // Exposure: each install-CTA group counts once per page load when at least half of it is visible.

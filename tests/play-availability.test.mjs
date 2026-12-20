@@ -78,3 +78,9 @@ test('internal status cache is short-lived and client responses are never cached
   assert.equal(calls,1);
  }finally{globalThis.fetch=oldFetch;if(oldCaches===undefined)delete globalThis.caches;else globalThis.caches=oldCaches}
 });
+
+test('current Play title "CruxCut: Climbing Video Editor" is recognized', () => {
+  const real = live.replace('"name":"CruxCut"', '"name":"CruxCut: Climbing Video Editor"');
+  assert.equal(inspectPlayListing(real, url), true);
+  assert.equal(inspectPlayListing(real.replace('CruxCut: Climbing','CruxCutter: Climbing'), url), false);
+});
