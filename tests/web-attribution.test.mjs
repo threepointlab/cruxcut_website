@@ -107,3 +107,10 @@ test('home_v2 arm is carried to App Store ct and Play install referrer (utm_cont
  assert.equal(attributedPlayURL(new URL(base+'/download/android?source=instagram&campaign=bio&arm=evil')),playURL(c));
  assert.equal(decorate('https://play.google.com/store/apps/details?id=other.app',c,base,'a'),'https://play.google.com/store/apps/details?id=other.app');
 });
+
+test('CruxCut App Store links without a provider token get pt so ct is counted',()=>{
+ const c=classify(base+'/','',null,1);
+ const u=new URL(decorate('https://apps.apple.com/app/id6771268613',c,base,'b'));
+ assert.equal(u.searchParams.get('pt'),'127608181');assert.equal(u.searchParams.get('ct'),'website_home_v2_b');assert.equal(u.searchParams.get('mt'),'8');
+ assert.equal(new URL(decorate('https://apps.apple.com/app/id1',c,base)).searchParams.has('pt'),false);
+});

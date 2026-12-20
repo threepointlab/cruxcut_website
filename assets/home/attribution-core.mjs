@@ -30,6 +30,7 @@ export const ARMS = ['a','b'];
 const armOf = arm => ARMS.includes(arm) ? arm : null;
 export function decorate(href, context, origin, arm) {
  const u = new URL(href,origin); const a = armOf(arm);
+ if(u.hostname === 'apps.apple.com' && /\/id6771268613$/.test(u.pathname) && !u.searchParams.has('pt')) { u.searchParams.set('pt','127608181'); u.searchParams.set('mt','8'); } // ct is only counted by App Store Connect with our provider token
  if(u.hostname === 'apps.apple.com') u.searchParams.set('ct',a ? `website_home_v2_${a}` : `website_${context.source}_${context.campaign}`);
  else if(u.origin === origin && u.pathname === '/download/android') {
   u.searchParams.set('source',context.source); u.searchParams.set('campaign',context.campaign); u.searchParams.set('attr_method',context.method);
