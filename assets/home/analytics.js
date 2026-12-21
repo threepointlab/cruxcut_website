@@ -3,8 +3,8 @@
    adds heatmaps/session replay. Each stays inert without its id; both are skipped under GPC/DNT. */
 (() => {
   if (navigator.globalPrivacyControl === true || navigator.doNotTrack === "1") return;
-  // Same crawler rule as the first-party counter (src/index.js) so bots, which the homepage forces into arm A, do not dilute A in Amplitude.
-  if (/bot|crawler|spider|headless|slurp|facebookexternalhit|preview|lighthouse/i.test(navigator.userAgent || "")) return;
+  // JS-running crawlers stay tracked (GEO) but are tagged; the homepage keeps them outside the A/B (arm "none").
+  const isBot = /bot|crawl|spider|headless|slurp|facebookexternalhit|preview|lighthouse/i.test(navigator.userAgent || "");
   const meta = (name) => document.querySelector(`meta[name="${name}"]`)?.content?.trim();
   const root = document.documentElement.dataset || {};
   const clarityId = meta("cruxcut-clarity-id");
@@ -22,7 +22,7 @@
   let amp = null;
   const NAMES = {pageview: "Web Page Viewed", click: "Web Store Clicked", cta_view: "Web CTA Viewed", scroll: "Web Scroll Depth"};
   const forward = (d) => {
-    const props = {page: d.page, source: d.source, campaign: d.campaign, method: d.method, exp: d.exp, arm: d.arm, platform: d.platform, locale: document.documentElement.lang};
+    const props = {page: d.page, source: d.source, campaign: d.campaign, method: d.method, exp: d.exp, arm: d.arm, platform: d.platform, locale: document.documentElement.lang, bot: isBot};
     if (d.event === "click") Object.assign(props, {target: d.target, placement: d.placement});
     else if (d.event === "cta_view") props.placement = d.placement;
     else if (d.event === "scroll") props.depth = Number(String(d.placement).slice(1));
@@ -40,6 +40,7 @@
     const id = new sdk.Identify();
     if (root.exp) id.set("web_home_v2_arm", root.exp);
     if (root.platform) id.set("web_platform", root.platform);
+    id.set("web_bot", isBot);
     sdk.identify(id);
     amp = sdk;
     queue.splice(0).forEach(forward);

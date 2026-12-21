@@ -104,6 +104,49 @@ function comingSoonPage(ko) {
     return `<!doctype html><html lang="${ko ? "ko" : "en"}"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${ko ? "Google Play 이용 가능 여부" : "Google Play availability"} · CruxCut</title><link rel="stylesheet" href="/assets/home/home.css?v=play-entry-1"><script src="/assets/home/attribution.js" defer></script><main class="android-fallback section-shell"><p class="eyebrow">CruxCut · Android</p><h1>${ko ? "Google Play에서 확인해 주세요" : "Check availability on Google Play"}</h1><p>${ko ? "지금은 스토어 연결을 확인할 수 없어요. 지원 기기와 지역을 Google Play에서 직접 확인하세요." : "We could not verify the store connection right now. Check Google Play for supported devices and regions."}</p><a class="button" href="${PLAY_URL}">${ko ? "Google Play 확인하기" : "View on Google Play"}</a><a class="button community-button" href="https://discord.gg/phFRhaWCU5">${ko ? "Discord 참여하기" : "Join the Discord"}</a><p><a href="${ko ? "/ko/" : "/"}">${ko ? "홈으로 돌아가기" : "Back to home"}</a></p></main></html>`;
 }
 
+
+// Crawler visits (GEO / search visibility). Server-side because most AI crawlers never run JS.
+// Bounded aggregate only: crawler family, group, page bucket, path and status. No IP, no query string.
+const CRAWLERS = [
+    ["chatgpt_user", "ai_user", /ChatGPT-User/i], ["claude_user", "ai_user", /Claude-User/i], ["perplexity_user", "ai_user", /Perplexity-User/i], ["mistral_user", "ai_user", /MistralAI-User/i],
+    ["oai_searchbot", "ai_search", /OAI-SearchBot/i], ["claude_searchbot", "ai_search", /Claude-SearchBot/i], ["perplexitybot", "ai_search", /PerplexityBot/i], ["duckassistbot", "ai_search", /DuckAssistBot/i],
+    ["gptbot", "ai_training", /GPTBot/i], ["claudebot", "ai_training", /ClaudeBot|anthropic-ai/i], ["ccbot", "ai_training", /CCBot/i], ["bytespider", "ai_training", /Bytespider/i],
+    ["meta_ai", "ai_training", /meta-external(agent|fetcher)/i], ["amazonbot", "ai_training", /Amazonbot/i], ["googleother", "ai_training", /GoogleOther|Google-CloudVertexBot/i],
+    ["googlebot", "search", /Googlebot|Google-InspectionTool|Storebot-Google|AdsBot-Google/i], ["bingbot", "search", /bingbot|BingPreview|msnbot/i], ["applebot", "search", /Applebot/i],
+    ["naver", "search", /Yeti\/|NaverBot/i], ["yandex", "search", /YandexBot/i], ["duckduckbot", "search", /DuckDuckBot/i], ["baidu", "search", /Baiduspider/i],
+    ["facebook", "social", /facebookexternalhit|facebookcatalog/i], ["kakao", "social", /kakaotalk-scrap/i], ["slack", "social", /Slackbot/i], ["discord", "social", /Discordbot/i],
+    ["twitter", "social", /Twitterbot/i], ["linkedin", "social", /LinkedInBot/i], ["telegram", "social", /TelegramBot/i],
+    ["seo_tool", "seo", /AhrefsBot|SemrushBot|MJ12bot|DotBot|DataForSeoBot|Screaming Frog/i],
+    ["headless", "automation", /HeadlessChrome|Lighthouse|PhantomJS/i],
+    ["other_bot", "other", /bot\b|bot\/|crawl|spider|slurp|preview/i],
+];
+export function crawlerOf(ua) {
+    for (const [name, group, re] of CRAWLERS) if (re.test(ua || "")) return {name, group};
+    return null;
+}
+const LOCALES = "ko|ja|es|zh-Hans|fr|de|it|pt|ru|uk|pl|cs|sk|hu|nl|tr|he|th|id|zh-Hant|zh-HK";
+export function crawlPage(path) {
+    if (path === "/" ) return "home_en";
+    if (path === "/ko" || path === "/ko/") return "home_ko";
+    if (path === "/llms.txt") return "llms";
+    if (path === "/robots.txt") return "robots";
+    if (path === "/sitemap.xml") return "sitemap";
+    if (path === "/guides" || path === "/guides/" || path.startsWith("/guides/")) return "guides_en";
+    if (new RegExp(`^/(${LOCALES})/guides(/|$)`).test(path)) return "guides_localized";
+    if (new RegExp(`^/(${LOCALES})(/|$)`).test(path)) return "localized_other";
+    return "other";
+}
+function recordCrawl(request, env, status) {
+    try {
+        if (!["GET", "HEAD"].includes(request.method) || !env.WEB_ANALYTICS?.writeDataPoint) return;
+        const bot = crawlerOf(request.headers.get("User-Agent"));
+        if (!bot) return;
+        const path = new URL(request.url).pathname;
+        if (/^\/(assets|hls|api)\//.test(path) || /\.(png|jpe?g|webp|gif|svg|ico|css|js|mjs|mp4|webm|woff2?|ttf|m3u8|ts|json)$/i.test(path)) return;
+        env.WEB_ANALYTICS.writeDataPoint({indexes: ["crawl"], blobs: ["crawl", bot.name, bot.group, crawlPage(path), path.slice(0, 120), String(status)], doubles: [1]});
+    } catch { /* Logging must never affect the response. */ }
+}
+
 const NOINDEX_PATHS = /^\/(404(\.html)?|admin(\/.*)?|mindmap|loading|download\/android|api\/.*)$/;
 
 const SECURITY_HEADERS = {
@@ -135,6 +178,7 @@ async function notFoundPage(request, env, response) {
 export default {
     async fetch(request, env) {
         const response = await notFoundPage(request, env, await route(request, env));
+        recordCrawl(request, env, response.status);
         return finalize(response, NOINDEX_PATHS.test(new URL(request.url).pathname));
     },
 };

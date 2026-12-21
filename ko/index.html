@@ -9,13 +9,13 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.cruxcut.com/ko/#webpage","url":"https://www.cruxcut.com/ko/","name":"CruxCut — iPhone·Android 클라이밍 영상 편집 앱","inLanguage":"ko","isPartOf":{"@id":"https://www.cruxcut.com/#website"},"about":{"@id":"https://www.cruxcut.com/#app"},"publisher":{"@id":"https://www.cruxcut.com/#organization"}},{"@type":"FAQPage","@id":"https://www.cruxcut.com/ko/#faq","inLanguage":"ko","mainEntity":[{"@type":"Question","name":"Android와 iPhone에서 다운로드할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네. CruxCut은 iPhone과 Android 모두에서 사용할 수 있습니다. iPhone은 App Store, Android 휴대폰은 Google Play에서 다운로드하세요. Android 앱에서도 자동 클라이머 추적, 크럭스 하이라이트, 경로 직접 보정, 9:16·3:4·1:1 내보내기를 지원합니다. 지원 기기와 지역은 각 스토어에서 확인하세요."}},{"@type":"Question","name":"CruxCut은 어떤 앱인가요?","acceptedAnswer":{"@type":"Answer","text":"클라이밍 원본 영상을 들찍, 크럭스 하이라이트, 경로 스티커로 만들어주는 iPhone·Android용 AI 영상 편집 앱입니다."}},{"@type":"Question","name":"리드와 볼더링 모두 사용할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네. 실내외 리드 클라이밍과 볼더링 영상 모두 사용할 수 있습니다."}},{"@type":"Question","name":"AI가 클라이머를 놓치면 어떻게 하나요?","acceptedAnswer":{"@type":"Answer","text":"등반 경로를 직접 입력하면 AI가 클라이머를 다시 특정하고 추적 경로를 보정합니다."}},{"@type":"Question","name":"영상이 서버로 업로드되나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 분석과 편집은 iPhone과 Android 모두 사용자의 휴대폰 안에서 처리됩니다."}}]}]}</script>
   <meta name="theme-color" content="#F4F0E9"><link rel="icon" href="/assets/home/cruxcut-mark.png"><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" crossorigin><link rel="stylesheet" href="/assets/home/home.css?v=cta-type-1"><link rel="preconnect" href="https://cdn.cruxcut.com"><link rel="stylesheet" href="/assets/home/exp.css?v=home-v2-9"><script>
 /* home_v2 A/B: 50/50 arm kept in localStorage (value "a"/"b" only, no identifier). ?exp=a|b forces an arm for QA. */
-(function(){var d=document.documentElement,u=navigator.userAgent||'',arm='a';
+(function(){var d=document.documentElement,u=navigator.userAgent||'',arm='';
 var ios=/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1),android=/Android/.test(u);
 var qp=new URLSearchParams(location.search).get('platform');d.dataset.platform=/^(ios|android|desktop)$/.test(qp||'')?qp:ios?'ios':android?'android':'desktop';
 try{var k='cruxcut_exp_home_v2',q=new URLSearchParams(location.search).get('exp');
 if(q==='a'||q==='b'){arm=q;localStorage.setItem(k,q);}
-else if(/bot|crawl|spider|slurp|preview|lighthouse/i.test(u)){arm='a';}
-else{var s=localStorage.getItem(k);arm=(s==='a'||s==='b')?s:(Math.random()<0.5?'a':'b');localStorage.setItem(k,arm);}}catch(e){arm='a';}
+else if(/bot|crawl|spider|slurp|preview|lighthouse|headless/i.test(u)){arm='none';}
+else{var s=localStorage.getItem(k);arm=(s==='a'||s==='b')?s:(Math.random()<0.5?'a':'b');localStorage.setItem(k,arm);}}catch(e){if(arm!=='a'&&arm!=='b'&&arm!=='none')arm=Math.random()<0.5?'a':'b';}
 d.dataset.exp=arm;
 window.__ccMount=function(s){var t=s&&s.previousElementSibling;if(d.dataset.exp==='b'&&t&&t.tagName==='TEMPLATE')t.replaceWith(t.content.cloneNode(true));};})();
 </script>

@@ -11,13 +11,13 @@
   <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="CruxCut — Climbing Video Editor for iPhone & Android"><meta name="twitter:description" content="CruxCut is an AI climbing video editor for iPhone and Android. Turn fixed climbing footage into a follow-cam edit. Download on the App Store or Google Play."><meta name="twitter:image" content="https://www.cruxcut.com/assets/home/og.png">
   <meta name="theme-color" content="#F4F0E9"><link rel="icon" href="/assets/home/cruxcut-mark.png"><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" crossorigin><link rel="stylesheet" href="/assets/home/home.css?v=cta-type-1"><link rel="preconnect" href="https://cdn.cruxcut.com"><link rel="stylesheet" href="/assets/home/exp.css?v=home-v2-9"><script>
 /* home_v2 A/B: 50/50 arm kept in localStorage (value "a"/"b" only, no identifier). ?exp=a|b forces an arm for QA. */
-(function(){var d=document.documentElement,u=navigator.userAgent||'',arm='a';
+(function(){var d=document.documentElement,u=navigator.userAgent||'',arm='';
 var ios=/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1),android=/Android/.test(u);
 var qp=new URLSearchParams(location.search).get('platform');d.dataset.platform=/^(ios|android|desktop)$/.test(qp||'')?qp:ios?'ios':android?'android':'desktop';
 try{var k='cruxcut_exp_home_v2',q=new URLSearchParams(location.search).get('exp');
 if(q==='a'||q==='b'){arm=q;localStorage.setItem(k,q);}
-else if(/bot|crawl|spider|slurp|preview|lighthouse/i.test(u)){arm='a';}
-else{var s=localStorage.getItem(k);arm=(s==='a'||s==='b')?s:(Math.random()<0.5?'a':'b');localStorage.setItem(k,arm);}}catch(e){arm='a';}
+else if(/bot|crawl|spider|slurp|preview|lighthouse|headless/i.test(u)){arm='none';}
+else{var s=localStorage.getItem(k);arm=(s==='a'||s==='b')?s:(Math.random()<0.5?'a':'b');localStorage.setItem(k,arm);}}catch(e){if(arm!=='a'&&arm!=='b'&&arm!=='none')arm=Math.random()<0.5?'a':'b';}
 d.dataset.exp=arm;
 window.__ccMount=function(s){var t=s&&s.previousElementSibling;if(d.dataset.exp==='b'&&t&&t.tagName==='TEMPLATE')t.replaceWith(t.content.cloneNode(true));};})();
 </script>
