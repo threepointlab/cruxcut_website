@@ -230,3 +230,8 @@ html[dir="rtl"] :is(.carousel-window,.workflow-phone,.az-stage,.before-after){di
 html[dir="rtl"] .slide-copy{direction:rtl}
 html[dir="rtl"] :is(.wordmark,.hero-wordmark){direction:ltr;justify-self:start}
 html[dir="rtl"] .lang-menu{right:auto;left:0}
+
+/* Longer languages: let the footer links wrap instead of pushing the page sideways. */
+.footer>*{min-width:0}
+.footer nav{flex-wrap:wrap}
+@media(min-width:601px) and (max-width:1180px){.home-locale .footer{display:grid;grid-template-columns:1fr;justify-items:start;gap:22px}}

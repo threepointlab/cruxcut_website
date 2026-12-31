@@ -83,3 +83,8 @@ test('language is counted per page without free text', async () => {
   const js = await read('assets/home/analytics.js');
   for (const s of ['browser_language','language_source','Web Language Changed','cruxcut\\.com$/.test(location.hostname)']) assert.ok(js.includes(s), s);
 });
+
+test('footer links wrap so long languages never push tablets sideways', async () => {
+  const css = await readFile(new URL('../assets/home/home.css', import.meta.url), 'utf8');
+  assert.match(css, /\.footer nav\{flex-wrap:wrap\}\n@media\(min-width:601px\)/);
+});
