@@ -1,5 +1,8 @@
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 const isKorean = document.documentElement?.lang === "ko";
+// Other languages ship their strings in a JSON block (scripts/build-home-locales.mjs); English is the key and the fallback.
+const copy = (() => { try { return JSON.parse(document.getElementById?.("cc-home-copy")?.textContent || "{}"); } catch { return {}; } })();
+const t = (text) => copy[text] || text;
 const canEnhancePage = typeof document.querySelector === "function";
 document.querySelector?.(".hero-wordmark")?.remove();
 
@@ -9,7 +12,7 @@ if (problemSection) {
   problemSection.dataset.beforeAfter = "";
   problemSection.innerHTML = isKorean
     ? `<div class="problem-sticky"><div class="problem-copy section-shell"><div class="problem-message problem-question"><h2 id="problem-title">들찍,<br>만들기 어렵나요?</h2><p>클라이머를 놓치지 않는 영상은<br>촬영도 편집도 어렵습니다.</p></div><div class="problem-message problem-answer"><p>AI 들찍 완성까지</p><h2><strong>평균 22초</strong></h2><small>영상만 고르면 CruxCut이 알아서 따라갑니다.</small></div></div><div class="before-after" role="group" aria-label="고정 카메라 원본과 AI 들찍 결과 비교"><figure class="compare-card compare-before"><figcaption>Before</figcaption><div class="compare-phone"><video class="before-image" data-problem-video muted loop playsinline preload="metadata" aria-label="클라이머가 작게 보이는 고정 카메라 원본"><source src="https://cdn.cruxcut.com/hls/lead1_w_belayer/master.m3u8" type="application/vnd.apple.mpegurl"></video></div></figure><figure class="compare-card compare-after"><figcaption>After</figcaption><div class="compare-phone"><video class="after-image" data-problem-video muted loop playsinline preload="metadata" poster="/assets/home/followcam-after-portrait.jpg" aria-label="클라이머를 확대해 따라가는 들찍 결과"><source src="https://cdn.cruxcut.com/hls/full-hd/master.m3u8" type="application/vnd.apple.mpegurl"></video></div></figure></div></div>`
-    : `<div class="problem-sticky"><div class="problem-copy section-shell"><div class="problem-message problem-question"><h2 id="problem-title">Follow-cam edits<br>Hard to make?</h2><p>Keeping the climber in frame makes<br>both filming and editing a challenge.</p></div><div class="problem-message problem-answer"><p>Your AI follow-cam is ready in</p><h2><strong>22 seconds</strong></h2><small>Just choose a video. CruxCut takes it from there.</small></div></div><div class="before-after" role="group" aria-label="Static camera footage compared with the AI follow-cam result"><figure class="compare-card compare-before"><figcaption>Before</figcaption><div class="compare-phone"><video class="before-image" data-problem-video muted loop playsinline preload="metadata" aria-label="Static wide climbing footage before editing"><source src="https://cdn.cruxcut.com/hls/lead1_w_belayer/master.m3u8" type="application/vnd.apple.mpegurl"></video></div></figure><figure class="compare-card compare-after"><figcaption>After</figcaption><div class="compare-phone"><video class="after-image" data-problem-video muted loop playsinline preload="metadata" poster="/assets/home/followcam-after-portrait.jpg" aria-label="Tight follow-cam result after editing"><source src="https://cdn.cruxcut.com/hls/full-hd/master.m3u8" type="application/vnd.apple.mpegurl"></video></div></figure></div></div>`;
+    : `<div class="problem-sticky"><div class="problem-copy section-shell"><div class="problem-message problem-question"><h2 id="problem-title">${t("Follow-cam edits<br>Hard to make?")}</h2><p>${t("Keeping the climber in frame makes<br>both filming and editing a challenge.")}</p></div><div class="problem-message problem-answer"><p>${t("Your AI follow-cam is ready in")}</p><h2><strong>${t("22 seconds")}</strong></h2><small>${t("Just choose a video. CruxCut takes it from there.")}</small></div></div><div class="before-after" role="group" aria-label="${t("Static camera footage compared with the AI follow-cam result")}"><figure class="compare-card compare-before"><figcaption>${t("Before")}</figcaption><div class="compare-phone"><video class="before-image" data-problem-video muted loop playsinline preload="metadata" aria-label="${t("Static wide climbing footage before editing")}"><source src="https://cdn.cruxcut.com/hls/lead1_w_belayer/master.m3u8" type="application/vnd.apple.mpegurl"></video></div></figure><figure class="compare-card compare-after"><figcaption>${t("After")}</figcaption><div class="compare-phone"><video class="after-image" data-problem-video muted loop playsinline preload="metadata" poster="/assets/home/followcam-after-portrait.jpg" aria-label="${t("Tight follow-cam result after editing")}"><source src="https://cdn.cruxcut.com/hls/full-hd/master.m3u8" type="application/vnd.apple.mpegurl"></video></div></figure></div></div>`;
 }
 
 const transformIntro = canEnhancePage ? document.querySelector(".transform-intro") : null;
@@ -17,18 +20,18 @@ const transformList = canEnhancePage ? document.querySelector(".transform-steps"
 if (transformIntro && transformList) {
   transformIntro.innerHTML = isKorean
     ? `<h2 id="transform-title">AI와 함께<br>쉬운 편집</h2><p>영상을 고르면 AI가 알아서 편집하고, 바로 저장할 수 있어요.</p>`
-    : `<h2 id="transform-title">Easy editing,<br>powered by AI</h2><p>Choose a video. AI handles the edit, so you can save and share right away.</p>`;
+    : `<h2 id="transform-title">${t("Easy editing,<br>powered by AI")}</h2><p>${t("Choose a video. AI handles the edit, so you can save and share right away.")}</p>`;
   transformList.innerHTML = isKorean
     ? `<li class="is-active" data-step="0"><span>01</span><div><strong>영상 선택</strong><p>편집할 등반 영상을 고르세요.</p></div></li><li data-step="1"><span>02</span><div><strong>자동 편집</strong><p>AI가 클라이머를 따라 들찍을 만듭니다.</p></div></li><li data-step="2"><span>03</span><div><strong>저장</strong><p>완성된 영상을 바로 저장하고 공유하세요.</p></div></li>`
-    : `<li class="is-active" data-step="0"><span>01</span><div><strong>Pick a video</strong><p>Choose the climb you want to edit.</p></div></li><li data-step="1"><span>02</span><div><strong>Automatic edit</strong><p>AI follows the climber and creates your follow-cam.</p></div></li><li data-step="2"><span>03</span><div><strong>Save</strong><p>Save and share your finished video right away.</p></div></li>`;
+    : `<li class="is-active" data-step="0"><span>01</span><div><strong>${t("Pick a video")}</strong><p>${t("Choose the climb you want to edit.")}</p></div></li><li data-step="1"><span>02</span><div><strong>${t("Automatic edit")}</strong><p>${t("AI follows the climber and creates your follow-cam.")}</p></div></li><li data-step="2"><span>03</span><div><strong>${t("Save")}</strong><p>${t("Save and share your finished video right away.")}</p></div></li>`;
 }
 
 const workflowStage = canEnhancePage ? document.querySelector("[data-transform-stage]") : null;
 if (workflowStage) {
   const workflowCopy = isKorean
     ? [["01", "영상 선택", "편집할 등반 영상을 고르세요."], ["02", "자동 편집", "AI가 클라이머를 따라 들찍을 만듭니다."], ["03", "저장", "완성된 영상을 바로 저장하고 공유하세요."]]
-    : [["01", "Pick a video", "Choose the climb you want to edit."], ["02", "Automatic edit", "AI follows the climber and creates your follow-cam."], ["03", "Save", "Save and share your finished video right away."]];
-  workflowStage.innerHTML = `<div class="workflow-step-overlays">${workflowCopy.map((item, index) => `<div class="workflow-step-overlay" data-workflow-copy="${index}"><span>${item[0]}</span><div><strong>${item[1]}</strong><p>${item[2]}</p></div></div>`).join("")}</div><div class="workflow-phone" aria-label="${isKorean ? "세 단계로 바뀌는 CruxCut iPhone 화면" : "CruxCut iPhone screens changing through three steps"}"><img class="workflow-screen screen-intro" src="/assets/home/app-home.png" alt="${isKorean ? "CruxCut 홈 화면" : "The CruxCut home screen"}"><img class="workflow-screen screen-select" src="/assets/home/app-select.png" alt="${isKorean ? "등반 영상 선택 화면" : "Choose a climbing video"}"><img class="workflow-screen screen-edit" src="/assets/home/app-edit.png" alt="${isKorean ? "AI 자동 편집 화면" : "AI automatic edit"}"><img class="workflow-screen screen-save" src="/assets/home/app-save.png" alt="${isKorean ? "완성된 영상 저장 화면" : "Save the finished video"}"></div>`;
+    : [["01", t("Pick a video"), t("Choose the climb you want to edit.")], ["02", t("Automatic edit"), t("AI follows the climber and creates your follow-cam.")], ["03", t("Save"), t("Save and share your finished video right away.")]];
+  workflowStage.innerHTML = `<div class="workflow-step-overlays">${workflowCopy.map((item, index) => `<div class="workflow-step-overlay" data-workflow-copy="${index}"><span>${item[0]}</span><div><strong>${item[1]}</strong><p>${item[2]}</p></div></div>`).join("")}</div><div class="workflow-phone" aria-label="${isKorean ? "세 단계로 바뀌는 CruxCut iPhone 화면" : t("CruxCut iPhone screens changing through three steps")}"><img class="workflow-screen screen-intro" src="/assets/home/app-home.png" alt="${isKorean ? "CruxCut 홈 화면" : t("The CruxCut home screen")}"><img class="workflow-screen screen-select" src="/assets/home/app-select.png" alt="${isKorean ? "등반 영상 선택 화면" : t("Choose a climbing video")}"><img class="workflow-screen screen-edit" src="/assets/home/app-edit.png" alt="${isKorean ? "AI 자동 편집 화면" : t("AI automatic edit")}"><img class="workflow-screen screen-save" src="/assets/home/app-save.png" alt="${isKorean ? "완성된 영상 저장 화면" : t("Save the finished video")}"></div>`;
 }
 
 document.querySelector?.(".environments")?.remove();
@@ -75,7 +78,7 @@ const workflowProofVideo = document.getElementById?.("workflow-proof-video");
 if (workflowProofVideo) proofVideos.push(workflowProofVideo);
 const playbackButtons = new Map([...document.querySelectorAll("[data-video-toggle]")].map((button) => [button.dataset.videoToggle, button]));
 const stickerOverlays = new Map([...document.querySelectorAll("[data-sticker-overlay-for]")].map((overlay) => [overlay.dataset.stickerOverlayFor, overlay]));
-const syncPlaybackButton = (video) => { const button = playbackButtons.get(video.id); if (!button) return; const action = video.paused ? (isKorean ? "재생" : "Play") : (isKorean ? "일시정지" : "Pause"); button.textContent = action; button.setAttribute("aria-label", isKorean ? `영상 ${action}` : `${action} video`); };
+const syncPlaybackButton = (video) => { const button = playbackButtons.get(video.id); if (!button) return; const action = video.paused ? (isKorean ? "재생" : t("Play")) : (isKorean ? "일시정지" : t("Pause")); button.textContent = action; button.setAttribute("aria-label", isKorean ? `영상 ${action}` : t(video.paused ? "Play video" : "Pause video")); };
 for (const video of proofVideos) {
   const button = playbackButtons.get(video.id); const stickerOverlay = stickerOverlays.get(video.id);
   video.addEventListener("play", () => syncPlaybackButton(video)); video.addEventListener("pause", () => syncPlaybackButton(video));
@@ -92,7 +95,7 @@ const workflowOverlays = canQueryOne ? [...document.querySelectorAll("[data-work
 const workflowScreens = canQueryOne ? [...document.querySelectorAll(".workflow-screen:not(.screen-intro)")] : [];
 const introScreen = canQueryOne ? document.querySelector(".screen-intro") : null;
 const stageCaption = canQueryOne ? document.querySelector("[data-stage-caption]") : null;
-const stageCaptions = isKorean ? ["영상 선택", "자동 편집 중", "저장 준비 완료"] : ["Choose video", "Editing automatically", "Ready to save"];
+const stageCaptions = isKorean ? ["영상 선택", "자동 편집 중", "저장 준비 완료"] : [t("Choose video"), t("Editing automatically"), t("Ready to save")];
 const clamp01 = (value) => Math.max(0, Math.min(1, value));
 const smoothstep = (start, end, value) => {
   const progress = clamp01((value - start) / Math.max(0.0001, end - start));

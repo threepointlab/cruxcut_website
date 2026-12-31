@@ -2,10 +2,8 @@ import assert from "node:assert/strict";
 import {readFile} from "node:fs/promises";
 import test from "node:test";
 
-const source = await readFile(new URL("../src/index.js", import.meta.url), "utf8");
 const config = await readFile(new URL("../wrangler.toml", import.meta.url), "utf8");
-const workerUrl = `data:text/javascript;base64,${Buffer.from(source).toString("base64")}`;
-const {default: worker} = await import(workerUrl);
+const {default: worker} = await import("../src/index.js");
 const publicAssetPaths = new Set([
     "/",
     "/ko/",

@@ -4,8 +4,7 @@ import test from "node:test";
 
 const read = (p) => readFile(new URL(p, import.meta.url), "utf8");
 const PLAY = "https://play.google.com/store/apps/details?id=com.threepointlab.cruxcut";
-const source = await read("../src/index.js");
-const {default: worker} = await import(`data:text/javascript;base64,${Buffer.from(source).toString("base64")}`);
+const {default: worker} = await import('../src/index.js');
 
 test("every guide offers both App Store and Google Play and no iOS-only CTA", async () => {
     const files = (await readdir(new URL("../guides/", import.meta.url))).filter((f) => f.endsWith(".html"));

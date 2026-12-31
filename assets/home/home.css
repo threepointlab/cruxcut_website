@@ -199,3 +199,34 @@ body :not(.wordmark,.wordmark *,.hero-wordmark,.hero-wordmark *,.route-sticker-w
   .hero-store-ctas .app-store-badge img{height:40px;width:auto}
   .hero-store-ctas .play-soon{font-size:11px}
 }
+
+/* Language menu: the only nav item besides Download that stays on phones. */
+.lang-switch{position:relative;font-size:13px;font-weight:700}
+.lang-switch summary{display:flex;align-items:center;gap:6px;min-height:44px;padding:0 8px;cursor:pointer;list-style:none;white-space:nowrap}
+.lang-switch summary::-webkit-details-marker{display:none}
+.lang-switch summary:focus-visible,.lang-menu a:focus-visible{outline:2px solid var(--orange);outline-offset:2px;border-radius:8px}
+.lang-menu{position:absolute;z-index:30;top:calc(100% + 12px);right:0;display:grid;grid-template-columns:1fr 1fr;gap:2px;width:min(340px,calc(100vw - 32px));max-height:min(60svh,520px);padding:10px;overflow:auto;overscroll-behavior:contain;border:1px solid var(--line);border-radius:18px;background:var(--paper);box-shadow:0 18px 50px rgba(20,20,20,.22)}
+.nav-links .lang-menu a{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:10px;color:var(--ink);font-size:14px;font-weight:600;letter-spacing:0;text-decoration:none}
+.nav-links .lang-menu a:hover{background:var(--paper-2)}
+.nav-links .lang-menu a[aria-current]{background:var(--ink);color:var(--paper)}
+@media(max-width:600px){.lang-menu{position:fixed;top:auto;right:16px;left:16px;bottom:calc(84px + env(safe-area-inset-bottom,0px));width:auto}}
+
+/* Generated languages: scripts that need their own fonts, spacing and line height. */
+html:is([lang="ja"],[lang^="zh"],[lang="th"],[lang="he"]) :is(h1,h2,h3,p,strong,small,a,span,summary,li){letter-spacing:-.01em!important}
+.home-locale .feature-story-copy{min-width:0}
+.home-locale :is(h1,h2,h3){text-wrap:balance}
+.home-locale p{text-wrap:pretty}
+html[lang="ja"] :is(h1,h2,h3,p){word-break:auto-phrase}
+html[lang="ja"] body{font-family:-apple-system,"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif}
+html[lang="zh-Hans"] body{font-family:-apple-system,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif}
+html[lang="zh-Hant"] body{font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif}
+html[lang="zh-HK"] body{font-family:-apple-system,"PingFang HK","Noto Sans HK","Microsoft JhengHei",sans-serif}
+html[lang="th"] body{font-family:-apple-system,"Thonburi","Noto Sans Thai","Leelawadee UI",sans-serif}
+html[lang="he"] body{font-family:-apple-system,"Arial Hebrew","Noto Sans Hebrew",Arial,sans-serif}
+html[lang="th"] :is(h1,h2,h3){line-height:1.3!important}
+html:is([lang="ja"],[lang^="zh"]) :is(h1,h2,h3){line-height:1.16!important}
+html:is([lang="ru"],[lang="uk"],[lang="cs"],[lang="sk"],[lang="pl"],[lang="hu"],[lang="tr"]) :is(h1,h2,h3){line-height:1.06!important}
+html[dir="rtl"] :is(.carousel-window,.workflow-phone,.az-stage,.before-after){direction:ltr}
+html[dir="rtl"] .slide-copy{direction:rtl}
+html[dir="rtl"] :is(.wordmark,.hero-wordmark){direction:ltr;justify-self:start}
+html[dir="rtl"] .lang-menu{right:auto;left:0}

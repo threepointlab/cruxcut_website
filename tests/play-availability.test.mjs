@@ -1,8 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import test from 'node:test';
-const source = await readFile(new URL('../src/index.js', import.meta.url), 'utf8');
-const {default:worker, inspectPlayListing, probePlayAvailability} = await import(`data:text/javascript;base64,${Buffer.from(source).toString('base64')}`);
+const {default:worker, inspectPlayListing, probePlayAvailability} = await import('../src/index.js');
 const url = 'https://play.google.com/store/apps/details?id=com.threepointlab.cruxcut';
 const identity = `<link rel="canonical" href="${url}"><script type="application/ld+json">{"@type":"SoftwareApplication","name":"CruxCut"}</script>`;
 const live = identity + '<button><span>Install</span></button>';

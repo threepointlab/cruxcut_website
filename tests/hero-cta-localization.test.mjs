@@ -17,7 +17,7 @@ for (const [file, lang, suffix, soon, storeAlt] of [
  assert.ok(hero.includes(`alt="${storeAlt}"`));
  assert.ok(hero.includes(`href="/download/android?lang=${lang}"`));
  assert.ok(hero.includes(`data-play-label>${soon}</span>`));
- assert.ok(html.includes('home.css?v=cta-type-1'));
+ assert.ok(html.includes('home.css?v=languages-1'));
 });
 
 test('preserves outlined, genuinely localized store artwork instead of replacing brand typefaces', async () => {

@@ -2,16 +2,596 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.cruxcut.com/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.cruxcut.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.cruxcut.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.cruxcut.com/th/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://www.cruxcut.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cruxcut.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://www.cruxcut.com/zh-HK/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.cruxcut.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cruxcut.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cruxcut.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.cruxcut.com/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://www.cruxcut.com/he/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.cruxcut.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.cruxcut.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.cruxcut.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.cruxcut.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://www.cruxcut.com/cs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.cruxcut.com/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://www.cruxcut.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cruxcut.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.cruxcut.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.cruxcut.com/hu/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.cruxcut.com/sk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cruxcut.com/"/>
+  </url>
+  <url>
+    <loc>https://www.cruxcut.com/ja/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cruxcut.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.cruxcut.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.cruxcut.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.cruxcut.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cruxcut.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://www.cruxcut.com/zh-HK/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.cruxcut.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cruxcut.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cruxcut.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.cruxcut.com/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://www.cruxcut.com/he/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.cruxcut.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.cruxcut.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.cruxcut.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.cruxcut.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://www.cruxcut.com/cs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.cruxcut.com/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://www.cruxcut.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cruxcut.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.cruxcut.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.cruxcut.com/hu/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.cruxcut.com/sk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cruxcut.com/"/>
+  </url>
+  <url>
+    <loc>https://www.cruxcut.com/th/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cruxcut.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.cruxcut.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.cruxcut.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.cruxcut.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cruxcut.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://www.cruxcut.com/zh-HK/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.cruxcut.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cruxcut.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cruxcut.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.cruxcut.com/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://www.cruxcut.com/he/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.cruxcut.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.cruxcut.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.cruxcut.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.cruxcut.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://www.cruxcut.com/cs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.cruxcut.com/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://www.cruxcut.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cruxcut.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.cruxcut.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.cruxcut.com/hu/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.cruxcut.com/sk/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cruxcut.com/"/>
   </url>
   <url>
     <loc>https://www.cruxcut.com/ko/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.cruxcut.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.cruxcut.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.cruxcut.com/th/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://www.cruxcut.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cruxcut.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://www.cruxcut.com/zh-HK/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.cruxcut.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cruxcut.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cruxcut.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.cruxcut.com/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://www.cruxcut.com/he/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.cruxcut.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.cruxcut.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.cruxcut.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.cruxcut.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://www.cruxcut.com/cs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.cruxcut.com/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://www.cruxcut.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cruxcut.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.cruxcut.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.cruxcut.com/hu/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.cruxcut.com/sk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cruxcut.com/"/>
+  </url>
+  <url>
+    <loc>https://www.cruxcut.com/es/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cruxcut.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.cruxcut.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.cruxcut.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.cruxcut.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cruxcut.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://www.cruxcut.com/zh-HK/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.cruxcut.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cruxcut.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cruxcut.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.cruxcut.com/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://www.cruxcut.com/he/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.cruxcut.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.cruxcut.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.cruxcut.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.cruxcut.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://www.cruxcut.com/cs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.cruxcut.com/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://www.cruxcut.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cruxcut.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.cruxcut.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.cruxcut.com/hu/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.cruxcut.com/sk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cruxcut.com/"/>
+  </url>
+  <url>
+    <loc>https://www.cruxcut.com/zh-HK/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cruxcut.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.cruxcut.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.cruxcut.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.cruxcut.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cruxcut.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://www.cruxcut.com/zh-HK/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.cruxcut.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cruxcut.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cruxcut.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.cruxcut.com/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://www.cruxcut.com/he/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.cruxcut.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.cruxcut.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.cruxcut.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.cruxcut.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://www.cruxcut.com/cs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.cruxcut.com/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://www.cruxcut.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cruxcut.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.cruxcut.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.cruxcut.com/hu/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.cruxcut.com/sk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cruxcut.com/"/>
+  </url>
+  <url>
+    <loc>https://www.cruxcut.com/id/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cruxcut.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.cruxcut.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.cruxcut.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.cruxcut.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cruxcut.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://www.cruxcut.com/zh-HK/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.cruxcut.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cruxcut.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cruxcut.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.cruxcut.com/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://www.cruxcut.com/he/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.cruxcut.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.cruxcut.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.cruxcut.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.cruxcut.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://www.cruxcut.com/cs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.cruxcut.com/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://www.cruxcut.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cruxcut.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.cruxcut.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.cruxcut.com/hu/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.cruxcut.com/sk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cruxcut.com/"/>
+  </url>
+  <url>
+    <loc>https://www.cruxcut.com/de/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cruxcut.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.cruxcut.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.cruxcut.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.cruxcut.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cruxcut.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://www.cruxcut.com/zh-HK/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.cruxcut.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cruxcut.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cruxcut.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.cruxcut.com/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://www.cruxcut.com/he/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.cruxcut.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.cruxcut.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.cruxcut.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.cruxcut.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://www.cruxcut.com/cs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.cruxcut.com/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://www.cruxcut.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cruxcut.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.cruxcut.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.cruxcut.com/hu/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.cruxcut.com/sk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cruxcut.com/"/>
+  </url>
+  <url>
+    <loc>https://www.cruxcut.com/fr/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cruxcut.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.cruxcut.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.cruxcut.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.cruxcut.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cruxcut.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://www.cruxcut.com/zh-HK/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.cruxcut.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cruxcut.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cruxcut.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.cruxcut.com/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://www.cruxcut.com/he/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.cruxcut.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.cruxcut.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.cruxcut.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.cruxcut.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://www.cruxcut.com/cs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.cruxcut.com/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://www.cruxcut.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cruxcut.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.cruxcut.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.cruxcut.com/hu/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.cruxcut.com/sk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cruxcut.com/"/>
+  </url>
+  <url>
+    <loc>https://www.cruxcut.com/zh-Hans/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cruxcut.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.cruxcut.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.cruxcut.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.cruxcut.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cruxcut.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://www.cruxcut.com/zh-HK/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.cruxcut.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cruxcut.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cruxcut.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.cruxcut.com/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://www.cruxcut.com/he/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.cruxcut.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.cruxcut.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.cruxcut.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.cruxcut.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://www.cruxcut.com/cs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.cruxcut.com/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://www.cruxcut.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cruxcut.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.cruxcut.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.cruxcut.com/hu/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.cruxcut.com/sk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cruxcut.com/"/>
+  </url>
+  <url>
+    <loc>https://www.cruxcut.com/he/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cruxcut.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.cruxcut.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.cruxcut.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.cruxcut.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cruxcut.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://www.cruxcut.com/zh-HK/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.cruxcut.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cruxcut.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cruxcut.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.cruxcut.com/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://www.cruxcut.com/he/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.cruxcut.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.cruxcut.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.cruxcut.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.cruxcut.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://www.cruxcut.com/cs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.cruxcut.com/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://www.cruxcut.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cruxcut.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.cruxcut.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.cruxcut.com/hu/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.cruxcut.com/sk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cruxcut.com/"/>
+  </url>
+  <url>
+    <loc>https://www.cruxcut.com/pt/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cruxcut.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.cruxcut.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.cruxcut.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.cruxcut.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cruxcut.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://www.cruxcut.com/zh-HK/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.cruxcut.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cruxcut.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cruxcut.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.cruxcut.com/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://www.cruxcut.com/he/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.cruxcut.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.cruxcut.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.cruxcut.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.cruxcut.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://www.cruxcut.com/cs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.cruxcut.com/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://www.cruxcut.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cruxcut.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.cruxcut.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.cruxcut.com/hu/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.cruxcut.com/sk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cruxcut.com/"/>
+  </url>
+  <url>
+    <loc>https://www.cruxcut.com/it/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cruxcut.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.cruxcut.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.cruxcut.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.cruxcut.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cruxcut.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://www.cruxcut.com/zh-HK/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.cruxcut.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cruxcut.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cruxcut.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.cruxcut.com/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://www.cruxcut.com/he/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.cruxcut.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.cruxcut.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.cruxcut.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.cruxcut.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://www.cruxcut.com/cs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.cruxcut.com/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://www.cruxcut.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cruxcut.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.cruxcut.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.cruxcut.com/hu/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.cruxcut.com/sk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cruxcut.com/"/>
+  </url>
+  <url>
+    <loc>https://www.cruxcut.com/nl/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cruxcut.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.cruxcut.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.cruxcut.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.cruxcut.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cruxcut.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://www.cruxcut.com/zh-HK/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.cruxcut.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cruxcut.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cruxcut.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.cruxcut.com/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://www.cruxcut.com/he/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.cruxcut.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.cruxcut.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.cruxcut.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.cruxcut.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://www.cruxcut.com/cs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.cruxcut.com/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://www.cruxcut.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cruxcut.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.cruxcut.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.cruxcut.com/hu/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.cruxcut.com/sk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cruxcut.com/"/>
+  </url>
+  <url>
+    <loc>https://www.cruxcut.com/pl/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cruxcut.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.cruxcut.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.cruxcut.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.cruxcut.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cruxcut.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://www.cruxcut.com/zh-HK/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.cruxcut.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cruxcut.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cruxcut.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.cruxcut.com/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://www.cruxcut.com/he/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.cruxcut.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.cruxcut.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.cruxcut.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.cruxcut.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://www.cruxcut.com/cs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.cruxcut.com/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://www.cruxcut.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cruxcut.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.cruxcut.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.cruxcut.com/hu/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.cruxcut.com/sk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cruxcut.com/"/>
+  </url>
+  <url>
+    <loc>https://www.cruxcut.com/cs/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cruxcut.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.cruxcut.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.cruxcut.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.cruxcut.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cruxcut.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://www.cruxcut.com/zh-HK/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.cruxcut.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cruxcut.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cruxcut.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.cruxcut.com/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://www.cruxcut.com/he/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.cruxcut.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.cruxcut.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.cruxcut.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.cruxcut.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://www.cruxcut.com/cs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.cruxcut.com/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://www.cruxcut.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cruxcut.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.cruxcut.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.cruxcut.com/hu/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.cruxcut.com/sk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cruxcut.com/"/>
+  </url>
+  <url>
+    <loc>https://www.cruxcut.com/zh-Hant/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cruxcut.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.cruxcut.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.cruxcut.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.cruxcut.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cruxcut.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://www.cruxcut.com/zh-HK/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.cruxcut.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cruxcut.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cruxcut.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.cruxcut.com/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://www.cruxcut.com/he/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.cruxcut.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.cruxcut.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.cruxcut.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.cruxcut.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://www.cruxcut.com/cs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.cruxcut.com/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://www.cruxcut.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cruxcut.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.cruxcut.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.cruxcut.com/hu/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.cruxcut.com/sk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cruxcut.com/"/>
+  </url>
+  <url>
+    <loc>https://www.cruxcut.com/uk/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cruxcut.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.cruxcut.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.cruxcut.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.cruxcut.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cruxcut.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://www.cruxcut.com/zh-HK/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.cruxcut.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cruxcut.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cruxcut.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.cruxcut.com/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://www.cruxcut.com/he/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.cruxcut.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.cruxcut.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.cruxcut.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.cruxcut.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://www.cruxcut.com/cs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.cruxcut.com/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://www.cruxcut.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cruxcut.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.cruxcut.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.cruxcut.com/hu/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.cruxcut.com/sk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cruxcut.com/"/>
+  </url>
+  <url>
+    <loc>https://www.cruxcut.com/ru/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cruxcut.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.cruxcut.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.cruxcut.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.cruxcut.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cruxcut.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://www.cruxcut.com/zh-HK/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.cruxcut.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cruxcut.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cruxcut.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.cruxcut.com/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://www.cruxcut.com/he/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.cruxcut.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.cruxcut.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.cruxcut.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.cruxcut.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://www.cruxcut.com/cs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.cruxcut.com/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://www.cruxcut.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cruxcut.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.cruxcut.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.cruxcut.com/hu/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.cruxcut.com/sk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cruxcut.com/"/>
+  </url>
+  <url>
+    <loc>https://www.cruxcut.com/tr/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cruxcut.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.cruxcut.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.cruxcut.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.cruxcut.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cruxcut.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://www.cruxcut.com/zh-HK/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.cruxcut.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cruxcut.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cruxcut.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.cruxcut.com/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://www.cruxcut.com/he/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.cruxcut.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.cruxcut.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.cruxcut.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.cruxcut.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://www.cruxcut.com/cs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.cruxcut.com/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://www.cruxcut.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cruxcut.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.cruxcut.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.cruxcut.com/hu/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.cruxcut.com/sk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cruxcut.com/"/>
+  </url>
+  <url>
+    <loc>https://www.cruxcut.com/hu/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cruxcut.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.cruxcut.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.cruxcut.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.cruxcut.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cruxcut.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://www.cruxcut.com/zh-HK/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.cruxcut.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cruxcut.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cruxcut.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.cruxcut.com/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://www.cruxcut.com/he/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.cruxcut.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.cruxcut.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.cruxcut.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.cruxcut.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://www.cruxcut.com/cs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.cruxcut.com/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://www.cruxcut.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cruxcut.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.cruxcut.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.cruxcut.com/hu/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.cruxcut.com/sk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cruxcut.com/"/>
+  </url>
+  <url>
+    <loc>https://www.cruxcut.com/sk/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cruxcut.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.cruxcut.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.cruxcut.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.cruxcut.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cruxcut.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://www.cruxcut.com/zh-HK/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.cruxcut.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cruxcut.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cruxcut.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.cruxcut.com/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://www.cruxcut.com/he/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.cruxcut.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.cruxcut.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.cruxcut.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.cruxcut.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://www.cruxcut.com/cs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.cruxcut.com/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://www.cruxcut.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cruxcut.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.cruxcut.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.cruxcut.com/hu/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.cruxcut.com/sk/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cruxcut.com/"/>
   </url>
   <url>

@@ -1,8 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
-const source=await readFile(new URL('../src/index.js',import.meta.url),'utf8');
-const {default:worker,crawlerOf,crawlPage}=await import(`data:text/javascript;base64,${Buffer.from(source).toString('base64')}`);
+const {default:worker,crawlerOf,crawlPage}=await import('../src/index.js');
 const base='https://www.cruxcut.com';
 const assets={fetch:async()=>new Response('<html></html>',{status:200,headers:{'Content-Type':'text/html'}})};
 
@@ -21,7 +20,7 @@ test('crawler families and groups',()=>{
 test('page buckets',()=>{
  assert.equal(crawlPage('/'),'home_en');assert.equal(crawlPage('/ko/'),'home_ko');assert.equal(crawlPage('/llms.txt'),'llms');
  assert.equal(crawlPage('/guides/climbing-video-tracking-problems'),'guides_en');assert.equal(crawlPage('/ja/guides/x'),'guides_localized');
- assert.equal(crawlPage('/de/'),'localized_other');assert.equal(crawlPage('/about'),'other');
+ assert.equal(crawlPage('/de/'),'home_de');assert.equal(crawlPage('/about'),'other');
 });
 test('crawler page hits are recorded server-side without query strings; humans and assets are not',async()=>{
  const points=[];const env={ASSETS:assets,WEB_ANALYTICS:{writeDataPoint:p=>points.push(p)}};

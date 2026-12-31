@@ -10,6 +10,6 @@ for (const file of ['index.html','ko/index.html'])
   const html = await read(file);
   assert.doesNotMatch(html, /#community|id="community"|community-(?:button|nav-link)/);
   assert.equal((html.match(/src="\/assets\/home\/attribution.js\?v=\d+"/g) || []).length, 1);
-  assert.match(html, /home.css\?v=cta-type-1/);
+  assert.match(html, /home.css\?v=languages-1/);
  });
 test('worker pages link to no Discord invite', async () => assert.doesNotMatch(await read('src/index.js'), /discord\.(?:gg|com)|Join the Discord|Discord 참여/));

@@ -46,4 +46,5 @@ export function playURL(context, arm) {
  u.searchParams.set('referrer',new URLSearchParams(r).toString());
  return u.href;
 }
-export function pageBucket(path) { return (path.startsWith('/guides') || /^\/(ko|ja|es|zh-Hans|fr|de|it|pt|ru|uk|pl|cs|sk|hu|nl|tr|he|th|id|zh-Hant|zh-HK)\/guides(\/|$)/.test(path)) ? 'guides' : path.startsWith('/download/android') ? 'android' : path === '/ko/' || path === '/ko' ? 'home_ko' : path === '/' ? 'home_en' : 'other'; }
+const HOME_PATH = /^\/(ko|ja|es|zh-Hans|fr|de|it|pt|ru|uk|pl|cs|sk|hu|nl|tr|he|th|id|zh-Hant|zh-HK)\/?$/;
+export function pageBucket(path) { return (path.startsWith('/guides') || /^\/(ko|ja|es|zh-Hans|fr|de|it|pt|ru|uk|pl|cs|sk|hu|nl|tr|he|th|id|zh-Hant|zh-HK)\/guides(\/|$)/.test(path)) ? 'guides' : path.startsWith('/download/android') ? 'android' : path === '/' ? 'home_en' : HOME_PATH.test(path) ? `home_${HOME_PATH.exec(path)[1]}` : 'other'; }

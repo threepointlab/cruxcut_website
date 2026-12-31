@@ -1,3 +1,4 @@
+import {LANG_CODES, acceptLanguages, cookieLanguage, homePath, pickLanguage} from '../assets/home/lang-core.mjs';
 // Local canonical redirects must keep campaign tags and other query parameters intact.
 function canonicalRedirect(path, incoming, status) {
     const destination = new URL(path, incoming);
@@ -7,6 +8,7 @@ function canonicalRedirect(path, incoming, status) {
 // Keep these bounded enums in sync with assets/home/attribution-core.mjs.
 const ATTR_SOURCES = ['instagram','reddit','google','bing','duckduckgo','chatgpt','perplexity','claude','gemini','copilot','other_referral','direct_or_unknown','other_campaign'];
 const ATTR_CAMPAIGNS = ['bio','story','community','website','launch','qa','other','none'];
+const ATTR_PAGES = [...LANG_CODES.map(l => `home_${l}`),'guides','android','other'];
 export function attributedPlayURL(url) {
     const source = url.searchParams.get('source'); const campaign = url.searchParams.get('campaign');
     if (!ATTR_SOURCES.includes(source) || !ATTR_CAMPAIGNS.includes(campaign)) return PLAY_URL;
@@ -39,7 +41,7 @@ export async function attributionEvent(request, env) {
     const fields = data.v === 2 ? v2Fields : v1Fields;
     const events = data.v === 2 ? ['pageview','click','cta_view','scroll'] : ['pageview','click'];
     const clickPlacements = data.v === 2 ? ['hero','nav','final','community','footer','dialog','sticky','zoom'] : ['hero','nav','final','community','footer','dialog'];
-    if (Object.keys(data).length !== fields.length || Object.keys(data).some(k => !fields.includes(k)) || !events.includes(data.event) || !ATTR_SOURCES.includes(data.source) || !ATTR_CAMPAIGNS.includes(data.campaign) || !['utm','referrer','none'].includes(data.method) || !['home_en','home_ko','guides','android','other'].includes(data.page) || !['none','appstore','googleplay'].includes(data.target)) return reply(400);
+    if (Object.keys(data).length !== fields.length || Object.keys(data).some(k => !fields.includes(k)) || !events.includes(data.event) || !ATTR_SOURCES.includes(data.source) || !ATTR_CAMPAIGNS.includes(data.campaign) || !['utm','referrer','none'].includes(data.method) || !ATTR_PAGES.includes(data.page) || !['none','appstore','googleplay'].includes(data.target)) return reply(400);
     if (data.v === 2 && (!['none','home_v2'].includes(data.exp) || !['none','a','b'].includes(data.arm) || (data.exp === 'none') !== (data.arm === 'none') || !['ios','android','desktop','other'].includes(data.platform))) return reply(400);
     const placementOk = data.event === 'pageview' ? data.target === 'none' && data.placement === 'none'
         : data.event === 'click' ? data.target !== 'none' && clickPlacements.includes(data.placement)
@@ -127,7 +129,8 @@ export function crawlerOf(ua) {
 const LOCALES = "ko|ja|es|zh-Hans|fr|de|it|pt|ru|uk|pl|cs|sk|hu|nl|tr|he|th|id|zh-Hant|zh-HK";
 export function crawlPage(path) {
     if (path === "/" ) return "home_en";
-    if (path === "/ko" || path === "/ko/") return "home_ko";
+    const home = new RegExp(`^/(${LOCALES})/?$`).exec(path);
+    if (home) return `home_${home[1]}`;
     if (path === "/llms.txt") return "llms";
     if (path === "/robots.txt") return "robots";
     if (path === "/sitemap.xml") return "sitemap";
@@ -200,6 +203,13 @@ async function hlsMedia(request, env, url) {
     return new Response(request.method === "HEAD" ? null : upstream.body, {headers});
 }
 
+// Only the bare homepage adapts. A choice made in the language menu wins, then the browser's own order.
+// Crawlers always get English at "/" and find the other languages through hreflang. Direct links such as /ja/ never move.
+export function homeLanguage(request) {
+    if (!["GET", "HEAD"].includes(request.method) || crawlerOf(request.headers.get("User-Agent")) || !(request.headers.get("Accept") || "").includes("text/html")) return "en";
+    return cookieLanguage(request.headers.get("Cookie")) || pickLanguage(acceptLanguages(request.headers.get("Accept-Language")));
+}
+
 async function route(request, env) {
         const url = new URL(request.url);
         if (url.pathname.startsWith("/hls/")) return hlsMedia(request, env, url);
@@ -214,7 +224,14 @@ async function route(request, env) {
         }
 
         if (url.pathname === "/") {
-            return env.ASSETS.fetch(request);
+            const lang = homeLanguage(request);
+            if (lang !== "en") {
+                const target = new URL(homePath(lang), url); target.search = url.search;
+                return new Response(null, {status: 302, headers: {Location: target.href, "Cache-Control": "private, no-store", Vary: "Accept-Language, Cookie"}});
+            }
+            const page = await env.ASSETS.fetch(request);
+            const headers = new Headers(page.headers); headers.append("Vary", "Accept-Language, Cookie");
+            return new Response(page.body, {status: page.status, statusText: page.statusText, headers});
         }
 
         if (url.pathname === "/ko" || url.pathname === "/ko/") {

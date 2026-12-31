@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {classify,referrerSource,decorate,playURL,TTL} from '../assets/home/attribution-core.mjs';
 const source=await readFile(new URL('../src/index.js',import.meta.url),'utf8');
-const {default:worker,attributedPlayURL}=await import(`data:text/javascript;base64,${Buffer.from(source).toString('base64')}`);
+const {default:worker,attributedPlayURL}=await import('../src/index.js');
 const base='https://www.cruxcut.com';
 const data={v:1,event:'pageview',source:'reddit',campaign:'bio',method:'utm',page:'home_en',target:'none',placement:'none'};
 const request=(body=data,headers={})=>new Request(base+'/api/attribution-event',{method:'POST',headers:{Origin:base,'Content-Type':'application/json',...headers},body:typeof body==='string'?body:JSON.stringify(body)});

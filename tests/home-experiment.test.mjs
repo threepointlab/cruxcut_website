@@ -4,7 +4,7 @@ import test from "node:test";
 
 const read = (p) => readFile(new URL(p, import.meta.url), "utf8");
 const source = await read("../src/index.js");
-const {default: worker} = await import(`data:text/javascript;base64,${Buffer.from(source).toString("base64")}`);
+const {default: worker} = await import('../src/index.js');
 const base = "https://www.cruxcut.com";
 const post = (body) => new Request(base + "/api/attribution-event", {method: "POST", headers: {Origin: base, "Content-Type": "application/json"}, body: JSON.stringify(body)});
 const v2 = {v: 2, event: "pageview", source: "instagram", campaign: "bio", method: "utm", page: "home_en", target: "none", placement: "none", exp: "home_v2", arm: "b", platform: "ios"};

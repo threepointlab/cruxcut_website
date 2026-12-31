@@ -2,6 +2,8 @@
   const links = [...document.querySelectorAll('[data-play-cta]')];
   const dialog = document.querySelector('.play-dialog');
   const ko = document.documentElement.lang === 'ko';
+  let label = 'Get CruxCut on Google Play';
+  try { label = JSON.parse(document.getElementById('cc-home-copy').textContent)[label] || label; } catch { /* English and Korean pages carry no copy block. */ }
   let opener;
   let checking = false;
   async function status() {
@@ -15,7 +17,7 @@
   function setLiveLabels() {
     links.forEach(link => {
       link.querySelector('[data-play-label]').hidden = true;
-      link.setAttribute('aria-label', ko ? 'Google Play에서 CruxCut 다운로드' : 'Get CruxCut on Google Play');
+      link.setAttribute('aria-label', ko ? 'Google Play에서 CruxCut 다운로드' : label);
     });
   }
   // Keep real fallback anchors: unsupported dialog/JS still reaches the server gate.
