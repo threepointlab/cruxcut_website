@@ -22,11 +22,11 @@ test('UTM wins, persists internally, expires, never retains arbitrary campaign',
  assert.equal(classify(base+'/?utm_source=private@example.com&utm_campaign=user123','',null,1).campaign,'other');
  assert.equal(classify(base,'https://www.reddit.com',null,1).method,'referrer');
 });
-test('bounded store campaigns preserve pt/mt, Discord untouched, official encoded Play referrer',()=>{
+test('bounded store campaigns preserve pt/mt, other hosts untouched, official encoded Play referrer',()=>{
  const c=classify(base+'/?utm_source=reddit&utm_campaign=bio','',null,1);
  const u=new URL(decorate('https://apps.apple.com/app/id1?pt=123&mt=8',c,base));
  assert.equal(u.searchParams.get('pt'),'123');assert.equal(u.searchParams.get('mt'),'8');assert.equal(u.searchParams.get('ct'),'website_reddit_bio');
- assert.equal(decorate('https://discord.gg/code',c,base),'https://discord.gg/code');
+ assert.equal(decorate('https://example.com/code',c,base),'https://example.com/code');
  assert.equal(new URL(playURL(c)).searchParams.get('referrer'),'utm_source=reddit&utm_campaign=bio&utm_medium=website');
  assert.equal(attributedPlayURL(new URL(base+'/download/android?source=reddit&campaign=bio')),playURL(c));
 });
@@ -49,7 +49,7 @@ test('bad origin, oversized bodies, methods, content type, bots and optout',asyn
  for(const headers of [{'Sec-GPC':'1'},{DNT:'1'},{'User-Agent':'Googlebot'}])assert.equal((await worker.fetch(request(data,headers),env)).status,204);
 });
 test('click target and placement fixtures all supported',async()=>{
- for(const target of ['appstore','googleplay','discord'])for(const placement of ['hero','nav','final','community','footer','dialog'])assert.equal((await worker.fetch(request({...data,event:'click',target,placement}),{WEB_ANALYTICS:{writeDataPoint(){}}})).status,204);
+ for(const target of ['appstore','googleplay'])for(const placement of ['hero','nav','final','community','footer','dialog'])assert.equal((await worker.fetch(request({...data,event:'click',target,placement}),{WEB_ANALYTICS:{writeDataPoint(){}}})).status,204);
 });
 
 test('browser controller network failures and blocked storage do not break clicks or duplicate pageviews',async()=>{

@@ -26,7 +26,7 @@
     if (d.event === "click") Object.assign(props, {target: d.target, placement: d.placement});
     else if (d.event === "cta_view") props.placement = d.placement;
     else if (d.event === "scroll") props.depth = Number(String(d.placement).slice(1));
-    const name = d.event === "click" && d.target === "discord" ? "Web Discord Clicked" : NAMES[d.event];
+    const name = NAMES[d.event];
     if (name) amp.track(name, props);
   };
   window.addEventListener("cruxcut:track", (e) => (amp ? forward(e.detail) : queue.push(e.detail)));

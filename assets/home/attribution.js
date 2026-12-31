@@ -30,7 +30,7 @@
   document.addEventListener('click',event => {
    const a = event.target.closest?.('a[href]'); if (!a) return;
    let u; try { u = new URL(a.href,location.origin); } catch { return; }
-   const target = u.hostname === 'apps.apple.com' ? 'appstore' : (u.origin === location.origin && u.pathname === '/download/android') || u.hostname === 'play.google.com' ? 'googleplay' : u.hostname === 'discord.gg' ? 'discord' : null;
+   const target = u.hostname === 'apps.apple.com' ? 'appstore' : (u.origin === location.origin && u.pathname === '/download/android') || u.hostname === 'play.google.com' ? 'googleplay' : null;
    if (!target) return;
    const explicit = a.closest('[data-cta-placement]')?.dataset?.ctaPlacement;
    const placement = PLACEMENTS.includes(explicit) ? explicit : a.closest('dialog') ? 'dialog' : a.closest('footer') ? 'footer' : a.closest('nav') ? 'nav' : a.closest('.hero') ? 'hero' : a.closest('.final-cta') ? 'final' : 'community';

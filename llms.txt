@@ -29,7 +29,6 @@
 - [About the operator](https://www.cruxcut.com/about): dkdev business details and contact.
 - [Privacy policy](https://www.cruxcut.com/privacy) and [English privacy policy](https://www.cruxcut.com/en/privacy).
 - [Terms](https://www.cruxcut.com/terms) and [English terms](https://www.cruxcut.com/en/terms).
-- [Community (Discord)](https://discord.gg/phFRhaWCU5)
 - [Instagram @cruxcutapp](https://www.instagram.com/cruxcutapp/)
 
 ## Guides

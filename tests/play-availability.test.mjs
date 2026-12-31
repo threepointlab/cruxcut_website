@@ -42,7 +42,6 @@ test('every homepage Play CTA keeps gated fallback after public release',async()
   const controlOnly=html.replace(/<template>[\s\S]*?<\/template>/g,'');
   assert.equal((controlOnly.match(/data-play-cta/g)||[]).length,2);
   assert.match(html,/<dialog[^>]*aria-labelledby="play-dialog-title" aria-describedby="play-dialog-description"/);
-  assert.match(html,/class="button hero-discord" href="https:\/\/discord.gg\/phFRhaWCU5"/);
  }
  const config=await readFile(new URL('../wrangler.toml',import.meta.url),'utf8');
  assert.match(config,/run_worker_first = \["\/api\/play-availability", "\/download\/android"/);

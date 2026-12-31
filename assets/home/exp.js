@@ -42,7 +42,7 @@
   let fitTimer; window.addEventListener("resize", () => { clearTimeout(fitTimer); fitTimer = setTimeout(fit, 120); });
 
   // Scroll reveals for calm, non-sticky blocks only (sticky scroll stories keep their own motion).
-  const groups = [".az-copy", ".az-stage", ".on-device-copy", ".on-device-points li", ".more-intro > *", ".feature-story-copy", ".trust > *", ".faq-item", ".community .section-shell > *", ".final-cta .section-shell > *"];
+  const groups = [".az-copy", ".az-stage", ".on-device-copy", ".on-device-points li", ".more-intro > *", ".feature-story-copy", ".trust > *", ".faq-item", ".final-cta .section-shell > *"];
   groups.forEach((selector) => document.querySelectorAll(selector).forEach((el, index) => {
     el.setAttribute("data-reveal", "");
     el.style.setProperty("--reveal-delay", `${Math.min(index, 5) * 70}ms`);
