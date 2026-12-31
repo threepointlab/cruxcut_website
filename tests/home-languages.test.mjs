@@ -81,5 +81,5 @@ test('language is counted per page without free text', async () => {
   const send = p => attributionEvent(new Request('https://www.cruxcut.com/api/attribution-event', {method: 'POST', headers: {'Content-Type': 'application/json', Origin: 'https://www.cruxcut.com'}, body: JSON.stringify({v:2,event:'pageview',source:'instagram',campaign:'bio',method:'utm',page:p,target:'none',placement:'none',exp:'home_v2',arm:'a',platform:'ios'})}), {WEB_ANALYTICS: {writeDataPoint: x => points.push(x)}});
   assert.equal((await send('home_ja')).status, 204); assert.equal((await send('home_xx')).status, 400); assert.equal(points.length, 1);
   const js = await read('assets/home/analytics.js');
-  for (const s of ['browser_language','language_source','Web Language Changed']) assert.ok(js.includes(s), s);
+  for (const s of ['browser_language','language_source','Web Language Changed','cruxcut\\.com$/.test(location.hostname)']) assert.ok(js.includes(s), s);
 });

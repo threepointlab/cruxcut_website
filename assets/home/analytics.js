@@ -3,6 +3,8 @@
    adds heatmaps/session replay. Each stays inert without its id; both are skipped under GPC/DNT. */
 (() => {
   if (navigator.globalPrivacyControl === true || navigator.doNotTrack === "1") return;
+  // Local and preview copies must never reach the production project.
+  if (!/(^|\.)cruxcut\.com$/.test(location.hostname)) return;
   // JS-running crawlers stay tracked (GEO) but are tagged; the homepage keeps them outside the A/B (arm "none").
   const isBot = /bot|crawl|spider|headless|slurp|facebookexternalhit|preview|lighthouse/i.test(navigator.userAgent || "");
   const meta = (name) => document.querySelector(`meta[name="${name}"]`)?.content?.trim();
